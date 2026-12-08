@@ -1,0 +1,44 @@
+name: bus data squash
+
+# data 브랜치는 수집 세션마다 몇 분 간격으로 커밋한다. 이력이 쌓이면 저장소가 커지므로
+# 주 1회 최신 트리 하나만 남긴다(bus-arrival/scripts/squash_data.sh). 파일 내용과 Pages 주소는 그대로다.
+on:
+  schedule:
+    # 일요일 03:17 KST(토 18:17 UTC): 평일 16:00~22:00 수집과 외부 cron(평일)이 없는 때.
+    - cron: '17 18 * * 6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# 수집 세션과 같은 그룹이다. 세션이 도는 동안에는 기다렸다가 끝난 뒤에 한다(세션 중 강제 푸시를 피한다).
+# 그룹마다 대기 실행은 하나뿐이라, 평일에 수동 실행하면 뒤이어 들어온 수집 실행이 이 대기 실행을 밀어낼 수 있다.
+concurrency:
+  group: bus-arrival-scrape
+  cancel-in-progress: false
+
+jobs:
+  squash:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout collector code (main)
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main
+          path: code
+          persist-credentials: false
+
+      - name: Checkout data branch
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: data
+          path: data-repo
+          # 부모 하나까지 받아야 이미 한 커밋인지 알 수 있다.
+          fetch-depth: 2
+
+      - name: Squash data history
+        run: |
+          git -C data-repo config user.name "github-actions"
+          git -C data-repo config user.email "actions@github.com"
+          bash code/bus-arrival/scripts/squash_data.sh data-repo

@@ -5,6 +5,7 @@ import datetime as dt
 import importlib.util
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -88,6 +89,75 @@ class DataBranchSeparationTests(unittest.TestCase):
             (bus_dir / "predict_log.csv").write_text(f"ts_kst,vehId,predict_sec\n{today}T18:00:00+09:00,11,600\n",
                                                      encoding="utf-8")
             self.assertEqual(1, guard_rows.main(["--repo", str(data_repo), "bus-arrival"]))
+
+
+@unittest.skipUnless(shutil.which("bash") and shutil.which("git"), "bash and git are required")
+class DataSquashTests(unittest.TestCase):
+    """squash_data.sh: data 이력을 최신 트리 하나로 줄이고, 그 사이 들어온 푸시는 지우지 않는다."""
+
+    GIT_ENV = DataBranchSeparationTests.GIT_ENV
+    SCRIPT = SCRIPTS / "squash_data.sh"
+
+    def _run(self, cwd: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess:
+        done = subprocess.run(list(args), cwd=cwd, env={**os.environ, **self.GIT_ENV},
+                              capture_output=True, text=True, encoding="utf-8", timeout=60)
+        if check:
+            self.assertEqual(0, done.returncode, f"{' '.join(args)}: {done.stdout}{done.stderr}")
+        return done
+
+    def _git(self, cwd: Path, *args: str) -> str:
+        return self._run(cwd, "git", *args).stdout.strip()
+
+    def _origin_with_history(self, base: Path, commits: int) -> Path:
+        origin = base / "origin.git"
+        self._git(base, "init", "-q", "--bare", "-b", "data", str(origin))
+        seed = base / "seed"
+        self._git(base, "init", "-q", "-b", "data", str(seed))
+        for n in range(commits):
+            (seed / "bus-arrival").mkdir(exist_ok=True)
+            (seed / "bus-arrival" / "status.json").write_text(json.dumps({"poll": n}), encoding="utf-8")
+            (seed / "bus-arrival" / "predict_log.csv").write_text("ts\n" + "".join(f"{i}\n" for i in range(n + 1)),
+                                                                  encoding="utf-8")
+            self._git(seed, "add", "-A")
+            self._git(seed, "commit", "-q", "-m", f"bus: {n}")
+        self._git(seed, "push", "-q", str(origin), "data")
+        return origin
+
+    def _clone(self, origin: Path, target: Path, depth: int = 2) -> Path:
+        self._git(origin.parent, "clone", "-q", "--branch", "data", f"--depth={depth}",
+                  f"file://{origin.as_posix()}", str(target))
+        return target
+
+    def test_squash_keeps_the_tree_and_leaves_one_commit(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            origin = self._origin_with_history(base, 5)
+            tree_before = self._git(origin, "rev-parse", "data^{tree}")
+            work = self._clone(origin, base / "work")
+            done = self._run(work, "bash", str(self.SCRIPT), ".")
+            self.assertIn("squashed to one commit", done.stdout)
+            self.assertEqual(tree_before, self._git(origin, "rev-parse", "data^{tree}"))
+            self.assertEqual("1", self._git(origin, "rev-list", "--count", "data"))
+            # 두 번째 실행은 이미 한 커밋이라 아무것도 하지 않는다.
+            again = self._clone(origin, base / "again")
+            done = self._run(again, "bash", str(self.SCRIPT), ".")
+            self.assertIn("already has a single commit", done.stdout)
+            self.assertEqual("1", self._git(origin, "rev-list", "--count", "data"))
+
+    def test_squash_refuses_when_data_moved_after_checkout(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            origin = self._origin_with_history(base, 3)
+            work = self._clone(origin, base / "work")
+            # 체크아웃 뒤에 수집 세션이 새 데이터를 푸시했다.
+            other = self._clone(origin, base / "other", depth=1)
+            (other / "bus-arrival" / "status.json").write_text(json.dumps({"poll": "new"}), encoding="utf-8")
+            self._git(other, "commit", "-q", "-am", "bus: new")
+            self._git(other, "push", "-q", "origin", "data")
+            tip = self._git(origin, "rev-parse", "data")
+            done = self._run(work, "bash", str(self.SCRIPT), ".", check=False)
+            self.assertNotEqual(0, done.returncode)
+            self.assertEqual(tip, self._git(origin, "rev-parse", "data"))
 
 
 if __name__ == "__main__":
