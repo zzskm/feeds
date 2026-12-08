@@ -1,0 +1,138 @@
+name: bus arrival scrape
+
+on:
+  schedule:
+    # 15:50 KST (UTC 06:50) 평일: 16:00~22:00 전체를 한 세션(330분)으로 커버
+    - cron: '50 6 * * 1-5'
+    # 백업 1: 첫 세션이 cron 누락되거나 조기 종료된 경우 17:30 KST 에 이어받음
+    - cron: '30 8 * * 1-5'
+    # 백업 2: 퇴근 후반(19:30 KST) 커버
+    - cron: '30 10 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      window:
+        description: "수집 시간대 KST (예: 16:00-22:00, 테스트용 00:00-23:59)"
+        default: "16:00-22:00"
+      session_minutes:
+        description: "세션 최대 길이 (분)"
+        default: "330"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: bus-arrival-scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Checkout collector code (main)
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main
+
+      - name: Checkout data branch
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: data
+          path: data-repo
+          fetch-depth: 1
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Cache pip
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-bus-${{ hashFiles('bus-arrival/requirements.txt', 'security-constraints.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-bus-
+
+      - name: Install deps
+        run: python -m pip install --disable-pip-version-check -r bus-arrival/requirements.txt
+
+      - name: Check Brotli runtime
+        run: python scripts/check-brotli-runtime.py
+
+      - name: Record runner network diagnostics
+        continue-on-error: true
+        timeout-minutes: 1
+        run: python bus-arrival/scripts/runner_diagnostics.py --output "$RUNNER_TEMP/bus-arrival-network.json"
+
+      - name: Probe arrival sources from this runner
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python bus-arrival/scripts/source_probe.py --output "$RUNNER_TEMP/bus-arrival-sources.json"
+        env:
+          SERVICE_KEY: ${{ secrets.BUS_SERVICE_KEY }}
+
+      - name: Collect session
+        id: collect
+        run: |
+          git -C data-repo config user.name "github-actions"
+          git -C data-repo config user.email "actions@github.com"
+          code=0
+          bash bus-arrival/scripts/session.sh || code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          exit $code
+        env:
+          SERVICE_KEY: ${{ secrets.BUS_SERVICE_KEY }}
+          BUS_DATA_REPO: "data-repo"
+          BUS_DATA_REL: "bus-arrival"
+          BUS_WINDOW: ${{ inputs.window || '16:00-22:00' }}
+          BUS_SESSION_MINUTES: ${{ inputs.session_minutes || '330' }}
+          BUS_PUBLISH_SECONDS: "120"
+          BUS_INTERVAL: "30"
+          BUS_IDLE_INTERVAL: "60"
+          BUS_SOURCES: "official,gbis_web,kakao,naver"
+          BUS_MAX_CONNECT_TIMEOUTS: "8"
+          BUS_URGENT_PREDICT_SEC: "900"
+          BUS_PRIMARY_MODE: "station-list"
+          BUS_SECONDARY_STATION_ID: "205000029"
+          BUS_GBIS_WEB: "1"
+          BUS_GBIS_WEB_MIN_GAP: "55"
+
+      - name: Preserve runner network diagnostics
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: bus-arrival-network-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/bus-arrival-network.json
+            ${{ runner.temp }}/bus-arrival-sources.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Preserve collection on failure
+        if: failure()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: bus-arrival-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data-repo/bus-arrival/*_log.csv
+            data-repo/bus-arrival/tracker_state.json
+            data-repo/bus-arrival/status.json
+            data-repo/bus-arrival/summary.json
+          retention-days: 14
+
+      - name: Alert on repeated runner failure
+        if: failure() && steps.collect.outputs.exit_code == '75'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create bus-alert --color B60205 --description "Bus arrival collector alerts" --force || true
+          existing=$(gh issue list --label bus-alert --state open --json number --jq '.[0].number // empty')
+          body="Runner retired after repeated API connect timeouts (exit 75).
+          Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [[ -n "$existing" ]]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "Bus arrival collector: repeated runner connect timeouts" --label bus-alert --body "$body"
+          fi

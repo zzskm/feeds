@@ -1,0 +1,39 @@
+name: bus collector tests
+on:
+  pull_request:
+    paths:
+      - 'bus-arrival/**'
+      - 'tests/**'
+      - '.github/workflows/bus_*.yml'
+      - 'security-constraints.txt'
+      - 'scripts/check-brotli-runtime.py'
+  push:
+    branches: [main]
+    paths:
+      - 'bus-arrival/**'
+      - 'tests/**'
+      - '.github/workflows/bus_*.yml'
+      - 'security-constraints.txt'
+      - 'scripts/check-brotli-runtime.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: python -m pip install --disable-pip-version-check -r bus-arrival/requirements.txt pytest
+      - name: Check Brotli runtime
+        run: python scripts/check-brotli-runtime.py
+      - name: Collector unit tests and session syntax check
+        run: |
+          python -m pytest tests/test_bus*.py tests/test_feeds_data_branch.py
+          bash -n bus-arrival/scripts/session.sh
