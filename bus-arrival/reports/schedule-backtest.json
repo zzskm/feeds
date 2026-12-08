@@ -1,0 +1,330 @@
+{
+  "scope": "no-vehicle polls 16:00-21:45 on evaluation days that have a later trusted arrival the same day",
+  "truth": "next trusted arrival: route_pass_log 07511 midpoint when matched, else arrival_log est_arrival_ts; not a measured arrival",
+  "error_sign": "actual - shown, minutes; negative = bus came earlier than shown",
+  "evaluation_days": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
+  ],
+  "evaluation_points": 4145,
+  "arrival_sources": {
+    "pass_midpoint": 185,
+    "est_arrival_ts": 274
+  },
+  "no_vehicle": {
+    "time_weighted_no_vehicle_share": 0.6298,
+    "no_vehicle_min_per_day": 226.4,
+    "window_min_per_day": 359.5,
+    "poll_weight_cap_sec": 180,
+    "stretches_min": {
+      "closed": 239,
+      "p10": 2.9,
+      "p25": 11.0,
+      "p50": 18.6,
+      "p75": 24.0,
+      "p90": 30.0,
+      "max": 36.3,
+      "over_30_min_share": 0.1004,
+      "open_at_last_poll": 20,
+      "note": "from first no-vehicle poll to the next vehicle poll; stretches still open at the last poll of a day are counted only in open_at_last_poll"
+    }
+  },
+  "estimators": {
+    "page_same_weekday": {
+      "label": "dashboard.js historyPoints + historicalNext port",
+      "points": 4145,
+      "estimates": 4139,
+      "shown_share": 0.9986,
+      "mae_min": 4.07,
+      "p05_min": -6.3,
+      "p50_min": 0.3,
+      "p95_min": 10.9,
+      "within_3_min_share": 0.6403,
+      "off_over_10_min_share": 0.085,
+      "earlier_over_5_min_share": 0.0606
+    },
+    "slot_pooled_weekdays": {
+      "label": "schedule_model, Mon-Fri pooled",
+      "points": 4145,
+      "estimates": 4145,
+      "shown_share": 1.0,
+      "mae_min": 3.46,
+      "p05_min": -4.3,
+      "p50_min": -0.1,
+      "p95_min": 7.8,
+      "within_3_min_share": 0.691,
+      "off_over_10_min_share": 0.0519,
+      "earlier_over_5_min_share": 0.0372,
+      "early_bound_held_share": 0.9559,
+      "states": {
+        "scheduled": 4089,
+        "overdue": 56
+      }
+    },
+    "slot_same_weekday": {
+      "label": "schedule_model, same weekday only",
+      "points": 4145,
+      "estimates": 3708,
+      "shown_share": 0.8946,
+      "mae_min": 11.22,
+      "p05_min": -60.4,
+      "p50_min": -0.2,
+      "p95_min": 6.8,
+      "within_3_min_share": 0.6235,
+      "off_over_10_min_share": 0.1475,
+      "earlier_over_5_min_share": 0.1518
+    },
+    "slot_same_weekday_min2": {
+      "label": "sensitivity: same weekday only, minimum days 2 instead of 3",
+      "points": 4145,
+      "estimates": 4145,
+      "shown_share": 1.0,
+      "mae_min": 4.06,
+      "p05_min": -6.8,
+      "p50_min": -0.1,
+      "p95_min": 7.6,
+      "within_3_min_share": 0.6748,
+      "off_over_10_min_share": 0.0625,
+      "earlier_over_5_min_share": 0.0598
+    }
+  },
+  "per_day": {
+    "2026-11-10": {
+      "points": 208,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-11": {
+      "points": 209,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-12": {
+      "points": 207,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-13": {
+      "points": 217,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-16": {
+      "points": 209,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-17": {
+      "points": 198,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-18": {
+      "points": 206,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-19": {
+      "points": 218,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-20": {
+      "points": 220,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 15
+    },
+    "2026-11-23": {
+      "points": 208,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-11-24": {
+      "points": 213,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-11-25": {
+      "points": 186,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-11-26": {
+      "points": 205,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-11-27": {
+      "points": 187,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-11-30": {
+      "points": 211,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-12-01": {
+      "points": 205,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-12-02": {
+      "points": 206,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 16
+    },
+    "2026-12-03": {
+      "points": 208,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 17
+    },
+    "2026-12-04": {
+      "points": 220,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 18
+    },
+    "2026-12-07": {
+      "points": 204,
+      "pooled_slots": 11,
+      "pooled_status": "ready",
+      "observed_days": 19
+    }
+  },
+  "last_day_slots": [
+    {
+      "expected": "16:04:34",
+      "early": "16:00:33",
+      "late": "16:17:17",
+      "days": 11,
+      "runs": 14
+    },
+    {
+      "expected": "16:47:50",
+      "early": "16:44:34",
+      "late": "16:54:16",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "17:19:47",
+      "early": "17:15:03",
+      "late": "17:21:41",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "17:48:07",
+      "early": "17:41:40",
+      "late": "17:52:50",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "18:31:32",
+      "early": "18:23:01",
+      "late": "18:38:25",
+      "days": 18,
+      "runs": 22
+    },
+    {
+      "expected": "19:14:40",
+      "early": "19:11:16",
+      "late": "19:19:09",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "19:51:46",
+      "early": "19:50:37",
+      "late": "19:55:05",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "20:20:21",
+      "early": "20:19:05",
+      "late": "20:24:45",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "20:40:26",
+      "early": "20:39:31",
+      "late": "20:43:17",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "21:10:18",
+      "early": "21:09:46",
+      "late": "21:13:12",
+      "days": 19,
+      "runs": 19
+    },
+    {
+      "expected": "21:40:30",
+      "early": "21:37:09",
+      "late": "21:40:58",
+      "days": 19,
+      "runs": 21
+    }
+  ],
+  "constants": {
+    "WINDOW_DAYS": 28,
+    "CLUSTER_GAP_SEC": 420,
+    "MIN_SLOT_DAYS": 3,
+    "MIN_SLOT_DAY_SHARE": 0.5,
+    "EARLY_QUANTILE": 0.05,
+    "LATE_QUANTILE": 0.95,
+    "SERVED_MARGIN_SEC": 300,
+    "OVERDUE_GRACE_SEC": 300,
+    "PASS_MAX_WIDTH_SEC": 200,
+    "PASS_MAX_OFFSET_SEC": 600
+  },
+  "source": {
+    "sha256": {
+      "predict_log.csv": "882a9f63f6bc8427ad666f84b33fabcdbcbe051bb101556c81451b86c39a5aa5",
+      "arrival_log.csv": "f1538b6d0d6eba068f26a9179378f18305dcbe29be05a196d569bbb3198cd02a",
+      "route_pass_log.csv": "376c92dc5574c7f08864962cb685f15daf17c3a8c52c8e51918f5f47e732f86e",
+      "holidays.json": "67bbb07435ff6e7759f3b0cf29276aab5b356b5a3254f214ce7d4fe41f9423a7"
+    }
+  }
+}
