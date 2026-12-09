@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 151710,
+  "signals_count": 151744,
   "target_estimated_arrivals_count": 478,
   "candidate_routes": [
     {
@@ -127,10 +127,10 @@
       "sta_order": 62,
       "observed_days": 30,
       "vehicle_signals": 610,
-      "followed_by_3100_within_20m": 366,
-      "follow_rate": 0.6,
-      "target_coverage": 0.507,
-      "median_lead_minutes": 9.06,
+      "followed_by_3100_within_20m": 365,
+      "follow_rate": 0.598,
+      "target_coverage": 0.504,
+      "median_lead_minutes": 9.07,
       "min_lead_minutes": 0.02,
       "max_lead_minutes": 19.98,
       "sufficient_for_screening": true
@@ -276,20 +276,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000192,
-      "route_name": "311",
-      "sta_order": 84,
-      "observed_days": 30,
-      "vehicle_signals": 267,
-      "followed_by_3100_within_20m": 134,
-      "follow_rate": 0.502,
-      "target_coverage": 0.454,
-      "median_lead_minutes": 9.18,
-      "min_lead_minutes": 0.0,
-      "max_lead_minutes": 19.92,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 241255002,
       "route_name": "66",
       "sta_order": 10,
@@ -315,6 +301,20 @@
       "median_lead_minutes": 7.24,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 20.0,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000192,
+      "route_name": "311",
+      "sta_order": 84,
+      "observed_days": 30,
+      "vehicle_signals": 267,
+      "followed_by_3100_within_20m": 133,
+      "follow_rate": 0.498,
+      "target_coverage": 0.454,
+      "median_lead_minutes": 9.0,
+      "min_lead_minutes": 0.0,
+      "max_lead_minutes": 19.92,
       "sufficient_for_screening": true
     },
     {
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-09T21:13:24.923387+09:00"
+  "generated_at": "2026-12-09T21:15:33.160577+09:00"
 }
