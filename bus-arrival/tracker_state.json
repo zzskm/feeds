@@ -4,20 +4,20 @@
   "cur_vid": 204003591,
   "cur_plate": "경기70아6517",
   "first_seen": "2026-12-09T17:01:55+09:00",
-  "last_seen": "2026-12-09T17:12:55+09:00",
-  "min_predict": 231,
+  "last_seen": "2026-12-09T17:13:55+09:00",
+  "min_predict": 120,
   "max_predict": 906,
-  "samples": 23,
-  "last_predict": 231,
+  "samples": 25,
+  "last_predict": 120,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "",
+  "last_flag": "PASS",
   "miss_count": 0,
-  "last_poll": "2026-12-09T17:12:55+09:00",
-  "last_success": "2026-12-09T17:12:55+09:00",
+  "last_poll": "2026-12-09T17:13:55+09:00",
+  "last_success": "2026-12-09T17:13:55+09:00",
   "last_location": 1,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-09T17:13:25+09:00",
+  "next_poll_ts": "2026-12-09T17:14:25+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -47,22 +47,22 @@
     },
     "gbis_web": {
       "date": "2026-12-09",
+      "calls": 25,
+      "ok": 25,
+      "fail": 0,
+      "consec_fail": 0,
+      "skip_until": null,
+      "last_success": "2026-12-09T17:13:55+09:00",
+      "last_error": null
+    },
+    "kakao": {
+      "date": "2026-12-09",
       "calls": 24,
       "ok": 24,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-09T17:11:25+09:00",
-      "last_error": null
-    },
-    "kakao": {
-      "date": "2026-12-09",
-      "calls": 23,
-      "ok": 23,
-      "fail": 0,
-      "consec_fail": 0,
-      "skip_until": null,
-      "last_success": "2026-12-09T17:12:25+09:00",
+      "last_success": "2026-12-09T17:13:25+09:00",
       "last_error": null
     }
   },
@@ -81,16 +81,14 @@
   },
   "rotation": {
     "bag": [
-      "kakao",
-      "gbis_web",
       "official"
     ]
   },
   "gbis_web": {
     "date": "2026-12-09",
-    "calls": 73,
-    "last_call": "2026-12-09T17:12:55+09:00",
-    "consec_fail": 0,
+    "calls": 74,
+    "last_call": "2026-12-09T17:13:55+09:00",
+    "consec_fail": 1,
     "skip_until": null,
     "last_success": "2026-12-09T17:12:57+09:00",
     "positions": {
