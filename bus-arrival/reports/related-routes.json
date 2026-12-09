@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 150058,
+  "signals_count": 150096,
   "target_estimated_arrivals_count": 474,
   "candidate_routes": [
     {
@@ -94,20 +94,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000007,
-      "route_name": "357",
-      "sta_order": 92,
-      "observed_days": 30,
-      "vehicle_signals": 265,
-      "followed_by_3100_within_20m": 161,
-      "follow_rate": 0.608,
-      "target_coverage": 0.514,
-      "median_lead_minutes": 9.55,
-      "min_lead_minutes": 0.22,
-      "max_lead_minutes": 19.98,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000146,
       "route_name": "누리2",
       "sta_order": 24,
@@ -119,6 +105,20 @@
       "median_lead_minutes": 9.68,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.9,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000007,
+      "route_name": "357",
+      "sta_order": 92,
+      "observed_days": 30,
+      "vehicle_signals": 266,
+      "followed_by_3100_within_20m": 161,
+      "follow_rate": 0.605,
+      "target_coverage": 0.514,
+      "median_lead_minutes": 9.55,
+      "min_lead_minutes": 0.22,
+      "max_lead_minutes": 19.98,
       "sufficient_for_screening": true
     },
     {
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-09T19:13:47.779832+09:00"
+  "generated_at": "2026-12-09T19:15:55.001636+09:00"
 }
