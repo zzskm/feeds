@@ -2,7 +2,8 @@ name: bus arrival scrape
 
 on:
   schedule:
-    # 15:50 KST (UTC 06:50) 평일: 16:00~22:00 전체를 한 세션(330분)으로 커버
+    # 15:50 KST (UTC 06:50) 평일: 16:00부터 한 세션(최대 330분, 21:20쯤 끝남). 이후는 대기 중인
+    # 백업·외부 dispatch 실행이 이어받아 23:00까지 수집한다 (concurrency 그룹이라 순서대로 실행)
     - cron: '50 6 * * 1-5'
     # 백업 1: 첫 세션이 cron 누락되거나 조기 종료된 경우 17:30 KST 에 이어받음
     - cron: '30 8 * * 1-5'
@@ -11,8 +12,8 @@ on:
   workflow_dispatch:
     inputs:
       window:
-        description: "수집 시간대 KST (예: 16:00-22:00, 테스트용 00:00-23:59)"
-        default: "16:00-22:00"
+        description: "수집 시간대 KST (예: 16:00-23:00, 테스트용 00:00-23:59)"
+        default: "16:00-23:00"
       session_minutes:
         description: "세션 최대 길이 (분)"
         default: "330"
@@ -86,7 +87,7 @@ jobs:
           SERVICE_KEY: ${{ secrets.BUS_SERVICE_KEY }}
           BUS_DATA_REPO: "data-repo"
           BUS_DATA_REL: "bus-arrival"
-          BUS_WINDOW: ${{ inputs.window || '16:00-22:00' }}
+          BUS_WINDOW: ${{ inputs.window || '16:00-23:00' }}
           BUS_SESSION_MINUTES: ${{ inputs.session_minutes || '330' }}
           BUS_PUBLISH_SECONDS: "120"
           BUS_INTERVAL: "30"

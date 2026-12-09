@@ -12,7 +12,7 @@ GBIS 버스 도착 로그 수집기 — 유라코퍼레이션.SK케미칼(07511)
 - --sources (BUS_SOURCES): 도착 정보 출처 교대 조회. official(공식 API)·gbis_web·kakao·naver 를 섞은 순서로
   매 조회 하나씩 쓰고, 실패하면 같은 조회 안에서 나머지로 넘어간다 (source_rotation.py, reports/SOURCES.md).
   predict_log.csv 의 source 열에 출처를 남기며, 안전 모델 보정은 official 행만 쓴다.
-- 평일 퇴근 시간대(기본 KST 16:00~22:00)에만 수집
+- 평일 퇴근 시간대(기본 KST 16:00~23:00)에만 수집
 - 차량 ID 매칭으로 도착 판정 (다른 차량으로 교체 / 후속 차량 없이 사라짐 모두 감지)
 - 실행 간 상태 저장 (tracker_state.json) — 짧은 수집 구간을 이어 붙여도 추적이 끊기지 않음
 - 일일 호출 상한 관리
@@ -63,8 +63,8 @@ TARGET_ROUTE_ID = 204000170
 STA_ORDER = 6
 STA_ORDER_SECONDARY = 12
 
-# 수집 시간대 (KST, 평일). 퇴근 시간대 기준.
-COLLECT_WINDOW = "16:00-22:00"
+# 수집 시간대 (KST, 평일). 퇴근 시간대 기준. 22~23시는 21:40 이후 첫 운행을 보려고 2026-12-09에 넣었다.
+COLLECT_WINDOW = "16:00-23:00"
 
 ARRIVAL_BASE = "https://apis.data.go.kr/6410000/busarrivalservice/v2"
 USER_AGENT = "Mozilla/5.0 (compatible; bus-arrival-log/1.0)"
