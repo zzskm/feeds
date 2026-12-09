@@ -273,6 +273,32 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 204000146,
+      "route_name": "누리2",
+      "sta_order": 24,
+      "observed_days": 30,
+      "vehicle_events": 266,
+      "labelled_events": 246,
+      "matched": 122,
+      "nonmatched": 124,
+      "censored": 20,
+      "proxy_hit_rate": 0.496,
+      "target_absent_at_first_signal": 153,
+      "simultaneous_eta_pairs": 113,
+      "candidate_eta_before_target_eta": 72,
+      "median_simultaneous_lead_min": 2.68,
+      "forward_date_test": {
+        "status": "screening_only",
+        "test_events": 113,
+        "candidate_hit_rate": 0.504,
+        "time_only_hit_rate": 0.548,
+        "difference_pp": -4.3,
+        "train_days": 18,
+        "test_days": 12
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 204000192,
       "route_name": "311",
       "sta_order": 84,
@@ -293,32 +319,6 @@
         "candidate_hit_rate": 0.602,
         "time_only_hit_rate": 0.659,
         "difference_pp": -5.7,
-        "train_days": 18,
-        "test_days": 12
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 204000146,
-      "route_name": "누리2",
-      "sta_order": 24,
-      "observed_days": 30,
-      "vehicle_events": 266,
-      "labelled_events": 245,
-      "matched": 122,
-      "nonmatched": 123,
-      "censored": 21,
-      "proxy_hit_rate": 0.498,
-      "target_absent_at_first_signal": 153,
-      "simultaneous_eta_pairs": 113,
-      "candidate_eta_before_target_eta": 72,
-      "median_simultaneous_lead_min": 2.68,
-      "forward_date_test": {
-        "status": "screening_only",
-        "test_events": 112,
-        "candidate_hit_rate": 0.509,
-        "time_only_hit_rate": 0.546,
-        "difference_pp": -3.7,
         "train_days": 18,
         "test_days": 12
       },
@@ -507,6 +507,32 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 204000056,
+      "route_name": "4500",
+      "sta_order": 83,
+      "observed_days": 29,
+      "vehicle_events": 181,
+      "labelled_events": 175,
+      "matched": 103,
+      "nonmatched": 72,
+      "censored": 6,
+      "proxy_hit_rate": 0.589,
+      "target_absent_at_first_signal": 77,
+      "simultaneous_eta_pairs": 104,
+      "candidate_eta_before_target_eta": 52,
+      "median_simultaneous_lead_min": -0.08,
+      "forward_date_test": {
+        "status": "screening_only",
+        "test_events": 79,
+        "candidate_hit_rate": 0.633,
+        "time_only_hit_rate": 0.691,
+        "difference_pp": -5.8,
+        "train_days": 17,
+        "test_days": 12
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 204000076,
       "route_name": "382",
       "sta_order": 55,
@@ -528,32 +554,6 @@
         "time_only_hit_rate": 0.618,
         "difference_pp": -14.3,
         "train_days": 18,
-        "test_days": 12
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 204000056,
-      "route_name": "4500",
-      "sta_order": 83,
-      "observed_days": 29,
-      "vehicle_events": 181,
-      "labelled_events": 174,
-      "matched": 103,
-      "nonmatched": 71,
-      "censored": 7,
-      "proxy_hit_rate": 0.592,
-      "target_absent_at_first_signal": 77,
-      "simultaneous_eta_pairs": 104,
-      "candidate_eta_before_target_eta": 52,
-      "median_simultaneous_lead_min": -0.08,
-      "forward_date_test": {
-        "status": "screening_only",
-        "test_events": 78,
-        "candidate_hit_rate": 0.641,
-        "time_only_hit_rate": 0.691,
-        "difference_pp": -5.0,
-        "train_days": 17,
         "test_days": 12
       },
       "eligible_for_alert_use": false
@@ -764,5 +764,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-09T18:15:08.672430+09:00"
+  "generated_at": "2026-12-09T18:16:08.405044+09:00"
 }
