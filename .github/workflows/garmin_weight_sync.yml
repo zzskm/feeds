@@ -1,0 +1,283 @@
+name: garmin weight sync
+
+# garmin-weight 수집. 코드·설정·테스트는 zzskm/zzskm.github.io에 있고, 이 워크플로는 그 main을 받아 실행만 한다.
+# 결과(암호문 3개)는 이 저장소의 data 브랜치 garmin-weight/data/에 커밋하고, 페이지는 /feeds/garmin-weight/data/에서 읽는다.
+# 사이트 main의 history에 매 실행 새 IV로 다시 쓴 암호문이 쌓이지 않게 하려고 2026-12-09에 옮겼다(data는 주 1회 squash).
+on:
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: Days to resync (1-60), ending on end_date. 4 or more never empties, zeroes or lowers an existing cell.
+        required: false
+        default: "3"
+      end_date:
+        description: Last day to resync (YYYY-MM-DD, KST, not in the future). Empty means today. Use it to backfill in 30-day steps.
+        required: false
+        default: ""
+  # 정각은 GitHub 예약 실행이 가장 밀리는 시각이라 분을 비킨다. 00:41, 06:41, 09:41, 12:11 KST.
+  # 예약 실행은 1~12시간 늦게 시작한다. 아침에 잰 체중이 오전 안에 화면에 나오게 아침 슬롯을 둘 더 뒀다(2026-12-03).
+  schedule:
+    - cron: "41 15 * * *"
+    - cron: "41 21 * * *"
+    - cron: "41 0 * * *"
+    - cron: "11 3 * * *"
+  # 사이트 main에 설정이나 수집 코드가 들어오면 사이트의 garmin_weight_resync.yml이 이 워크플로를 workflow_dispatch로 깨운다
+  # (사이트 시크릿 FEEDS_DISPATCH_TOKEN). 이 파일이 main에 들어올 때도 한 번 돈다. 데이터 커밋은 data 브랜치라 걸리지 않는다.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/garmin_weight_sync.yml
+
+concurrency:
+  # 버스 수집(bus-arrival-scrape)과는 다른 그룹이다. 같은 data 브랜치에 푸시하지만 밀리면 아래 커밋 스텝이 다시 얹는다.
+  # 주간 squash는 --force-with-lease라 그 사이 이 워크플로가 푸시했으면 거절되고 데이터는 남는다.
+  group: ${{ github.workflow }}
+  # 실행 중인 수집을 끊지 않는다. 뒤 실행은 앞 실행이 끝날 때까지 기다린다.
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      # 수집 코드와 설정은 사이트 저장소(공개)의 main이다. 읽기만 하므로 자격 증명을 남기지 않는다.
+      - name: Checkout site code
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          repository: zzskm/zzskm.github.io
+          ref: main
+          path: site
+          fetch-depth: 1
+          persist-credentials: false
+
+      # 전체 이력은 필요 없다. 푸시가 밀리면 최신 data를 얕게 받아 데이터 파일만 다시 얹는다.
+      - name: Checkout data branch
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: data
+          path: data-repo
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Cache pip dependencies
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('site/requirements.txt', 'site/security-constraints.txt') }}-garmin-weight
+          restore-keys: |
+            ${{ runner.os }}-pip-
+
+      - name: Install dependencies
+        working-directory: site
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Check Brotli runtime
+        working-directory: site
+        run: python scripts/check-brotli-runtime.py --require-curl
+
+      # 수집 스크립트는 사이트 체크아웃 안의 기본 경로(garmin-weight/data/)를 읽고 쓴다. 직전 결과를 data 브랜치에서 그 자리로 가져온다.
+      # data 브랜치에 아직 없는 파일(첫 실행)은 사이트 체크아웃에 있던 것을 그대로 쓴다.
+      - name: Bring previous data
+        env:
+          DATA_FILES: "daily_metrics.enc.json daily_metrics.csv summary.json private.enc.json"
+        run: |
+          set -euo pipefail
+          mkdir -p site/garmin-weight/data
+          for f in $DATA_FILES; do
+            if [[ -f "data-repo/garmin-weight/data/$f" ]]; then
+              cp "data-repo/garmin-weight/data/$f" "site/garmin-weight/data/$f"
+              echo "previous $f from data"
+            elif [[ -f "site/garmin-weight/data/$f" ]]; then
+              echo "previous $f from site"
+            fi
+          done
+          echo "::notice::garmin site code $(git -C site rev-parse --short=12 HEAD)"
+
+      # 비밀번호 로그인은 토큰 캐시가 없거나 거부될 때의 대체 경로라서 항상 필요하다.
+      # GARMIN_TOKENS 시크릿은 토큰 캐시 암호화 키다. Garmin 토큰이 아니며 Python에는 넘기지 않는다.
+      - name: Check auth secrets
+        run: |
+          if [[ -z "${GARMIN_EMAIL}" || -z "${GARMIN_PASSWORD}" ]]; then
+            echo "::error::Set both GARMIN_EMAIL and GARMIN_PASSWORD secrets (password login is the fallback for the token cache)."
+            exit 1
+          fi
+          if [[ -z "${GARMIN_TOKEN_KEY}" ]]; then
+            echo "::warning::GARMIN_TOKENS secret (token cache key) is empty; logging in with password only."
+          fi
+        env:
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
+          GARMIN_TOKEN_KEY: ${{ secrets.GARMIN_TOKENS }}
+
+      # 토큰 캐시(S1): garminconnect 토큰 파일을 GARMIN_TOKENS 값으로 암호화해 Actions 캐시에 둔다.
+      # 캐시는 바꿀 수 없으므로 실행마다 새 키로 저장하고, 복원은 접두사로 가장 최근 것을 받는다.
+      # 경로 문자열이 캐시 버전에 들어가므로 복원과 저장은 같은 경로를 써야 한다.
+      # 복원도 저장처럼 main에서만 한다. 다른 브랜치의 수동 실행이 main의 토큰으로 로그인하면 토큰이 갱신될 수 있는데,
+      # 그 실행은 저장하지 않으므로 main의 캐시에 남은 리프레시 토큰이 무효가 된다. 다른 브랜치는 비밀번호로 로그인한다.
+      - name: Restore token cache
+        if: github.ref == 'refs/heads/main'
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ${{ runner.temp }}/garmin-token-cache
+          key: garmin-tokens-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: garmin-tokens-v1-
+
+      # 복호화에 실패하면 파일 없이 계속한다(비밀번호 로그인 후 새 토큰을 저장한다).
+      - name: Decrypt token cache
+        env:
+          GARMIN_TOKEN_KEY: ${{ secrets.GARMIN_TOKENS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          if [[ -z "${GARMIN_TOKEN_KEY}" ]]; then
+            echo "No cache key; token cache disabled."
+            exit 0
+          fi
+          dir="$RUNNER_TEMP/garmin-tokens"
+          enc="$RUNNER_TEMP/garmin-token-cache/garmin_tokens.json.enc"
+          mkdir -p "$dir"
+          echo "GARMIN_TOKEN_DIR=$dir" >> "$GITHUB_ENV"
+          if [[ ! -f "$enc" ]]; then
+            echo "No token cache yet."
+            exit 0
+          fi
+          if openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -pass env:GARMIN_TOKEN_KEY -in "$enc" -out "$dir/garmin_tokens.json" 2>/dev/null; then
+            sha256sum "$dir/garmin_tokens.json" | cut -d' ' -f1 > "$RUNNER_TEMP/garmin-tokens.sha"
+            echo "Token cache restored."
+          else
+            rm -f "$dir/garmin_tokens.json"
+            echo "::warning::garmin token cache could not be decrypted; using password"
+          fi
+
+      # 입력 검증은 sync_garmin.py가 한다: 날 수 1~60, 실제로 있는 날짜, 미래 날짜 거절, CSV 첫 날짜 앞은 자름.
+      # 4일 이상이면 보호 병합으로 돈다(값이 있던 칸을 비우거나 0으로 만들지 않는다). 그것도 스크립트가 정한다.
+      # 여기서는 형태만 본다. 셸 산술은 08·099 같은 값을 8진수로 읽다 실패해 검사가 통째로 빠지므로 쓰지 않는다.
+      - name: Sync Garmin aggregates
+        id: sync
+        working-directory: site
+        run: |
+          set -euo pipefail
+          if ! [[ "${BACKFILL_DAYS}" =~ ^[1-9][0-9]?$ ]]; then
+            echo "::error::backfill_days must be a whole number from 1 to 60 without leading zeros"
+            exit 1
+          fi
+          args=(--backfill-days "${BACKFILL_DAYS}")
+          if [[ -n "${END_DATE}" ]]; then
+            if ! [[ "${END_DATE}" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              echo "::error::end_date must be YYYY-MM-DD"
+              exit 1
+            fi
+            args+=(--date "${END_DATE}")
+          fi
+          python garmin-weight/scripts/sync_garmin.py "${args[@]}"
+        env:
+          BACKFILL_DAYS: ${{ github.event.inputs.backfill_days || '3' }}
+          END_DATE: ${{ github.event.inputs.end_date || '' }}
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
+          # vault me 범위 키(base64 32바이트). config.json을 풀고 daily_metrics·summary·private.enc.json을 모두 봉투 v2로 쓴다.
+          # 예전 비공개 기록 비밀번호(GARMIN_DOSE_KEY → PRIVATE_LOG_KEY)는 v1 파일을 옮길 때만 필요했다. 옮기기가 끝나 넘기지 않는다.
+          VAULT_ME_KEY: ${{ secrets.VAULT_ME_KEY }}
+          VAULT_ME_KID: ${{ secrets.VAULT_ME_KID || '1' }}
+
+      # 수집이 실패해도 로그인 중에 토큰이 갱신됐을 수 있으므로 always()다. 바뀐 토큰만, main에서만 저장한다.
+      - name: Encrypt tokens for the cache
+        id: token-encrypt
+        if: always() && github.ref == 'refs/heads/main' && env.GARMIN_TOKEN_DIR != ''
+        env:
+          GARMIN_TOKEN_KEY: ${{ secrets.GARMIN_TOKENS }}
+        run: |
+          set -euo pipefail
+          umask 077
+          token="$GARMIN_TOKEN_DIR/garmin_tokens.json"
+          if [[ ! -f "$token" ]] || ! jq -e '.di_token and .di_refresh_token' "$token" >/dev/null 2>&1; then
+            echo "No usable tokens to save."
+            exit 0
+          fi
+          if [[ "$(cat "$RUNNER_TEMP/garmin-tokens.sha" 2>/dev/null || true)" == "$(sha256sum "$token" | cut -d' ' -f1)" ]]; then
+            echo "Tokens unchanged."
+            exit 0
+          fi
+          mkdir -p "$RUNNER_TEMP/garmin-token-cache"
+          openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -md sha256 -pass env:GARMIN_TOKEN_KEY -in "$token" -out "$RUNNER_TEMP/garmin-token-cache/garmin_tokens.json.enc"
+          echo "save=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save token cache
+        if: always() && steps.token-encrypt.outputs.save == 'true'
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ${{ runner.temp }}/garmin-token-cache
+          key: garmin-tokens-v1-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Remove plaintext tokens
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/garmin-tokens" "$RUNNER_TEMP/garmin-tokens.sha"
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: garmin-weight-data
+          path: |
+            site/garmin-weight/data/daily_metrics.enc.json
+            site/garmin-weight/data/daily_metrics.csv
+            site/garmin-weight/data/summary.json
+          if-no-files-found: ignore
+          # 같은 내용이 커밋되므로 오래 둘 필요가 없다. 실패한 실행의 결과를 볼 때만 쓴다.
+          retention-days: 7
+
+      # 수집이 실패하면(전부 실패, 중간에 멈춤, Garmin 응답 없음) sync 스크립트가 1로 끝나 이 스텝은 건너뛴다
+      # (직전 데이터 유지, 실패 알림). 조건은 수집 스텝의 결과만 본다. 수집은 성공했는데 그 뒤의 뒷정리
+      # (토큰 암호화, 캐시 저장, 아티팩트 업로드)가 실패했다고 받은 데이터를 버리지 않는다.
+      # data 브랜치의 garmin-weight/data/는 이 워크플로만 쓴다. 같은 브랜치에 버스 수집도 몇 분마다 푸시하므로,
+      # 푸시가 밀리면 최신 data 위에 같은 파일을 다시 얹어 커밋한다. 결과 파일은 사이트 체크아웃(SOURCE_DIR)에서 가져온다.
+      - name: Commit and push data
+        if: ${{ !cancelled() && steps.sync.outcome == 'success' && github.ref == 'refs/heads/main' }}
+        working-directory: data-repo
+        env:
+          # VAULT_ME_KEY가 설정되면 daily_metrics.enc.json·summary.json·private.enc.json이 모두 암호문으로 갱신된다.
+          DATA_FILES: "garmin-weight/data/daily_metrics.enc.json garmin-weight/data/daily_metrics.csv garmin-weight/data/summary.json garmin-weight/data/private.enc.json"
+          SOURCE_DIR: ../site
+          DATA_BRANCH: data
+          MAX_ATTEMPTS: "5"
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          stash="$RUNNER_TEMP/garmin-data"
+          mkdir -p "$stash"
+          present=()
+          for f in $DATA_FILES; do
+            if [[ -f "$SOURCE_DIR/$f" ]]; then cp "$SOURCE_DIR/$f" "$stash/"; present+=("$f"); fi
+          done
+
+          for attempt in $(seq 1 "$MAX_ATTEMPTS"); do
+            for f in "${present[@]}"; do mkdir -p "$(dirname "$f")"; cp "$stash/$(basename "$f")" "$f"; done
+            git add "${present[@]}"
+            if git diff --staged --quiet; then
+              echo "No data changes to commit."
+              exit 0
+            fi
+            git commit -q -m "chore: update garmin weight data"
+            if git push origin "HEAD:$DATA_BRANCH"; then
+              echo "Push succeeded on attempt $attempt."
+              exit 0
+            fi
+            echo "Push failed on attempt $attempt; re-applying data files on the latest $DATA_BRANCH."
+            sleep $((attempt * 2))
+            git fetch -q --depth=1 origin "$DATA_BRANCH"
+            git reset -q --hard FETCH_HEAD
+          done
+
+          echo "::error::Push still failing after $MAX_ATTEMPTS attempts"
+          exit 1
