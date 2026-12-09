@@ -1,6 +1,6 @@
 {
-  "last_poll": "2026-12-09T19:40:40+09:00",
-  "last_poll_local": "2026-12-09 19:40:42+09:00",
+  "last_poll": "2026-12-09T19:41:40+09:00",
+  "last_poll_local": "2026-12-09 19:41:42+09:00",
   "route_id": 204000170,
   "secondary_station_id": 205000029,
   "secondary_mobile_no": "06004",
@@ -8,37 +8,37 @@
   "current_plate": "경기70아6518",
   "first_seen_ts": "2026-12-09T19:40:40+09:00",
   "safety": {
-    "api_arrival_ts": "2026-12-09T19:51:40+09:00",
-    "corrected_arrival_ts": "2026-12-09T19:49:49+09:00",
-    "safe_arrival_ts": "2026-12-09T19:35:58+09:00",
+    "api_arrival_ts": "2026-12-09T19:52:00+09:00",
+    "corrected_arrival_ts": "2026-12-09T19:50:09+09:00",
+    "safe_arrival_ts": "2026-12-09T19:36:18+09:00",
     "offset_sec": -942,
     "method": "trip_lower_quantile",
     "sample_trips": 172,
     "alpha": 0.05,
     "stalled_last_stop": false,
     "confidence": "conditional_estimate",
-    "observation_ts": "2026-12-09T19:40:40+09:00",
+    "observation_ts": "2026-12-09T19:41:40+09:00",
     "model_status": "ready",
     "fallback_sec": 660
   },
-  "predict_sec": 660,
-  "location_no": 5,
+  "predict_sec": 620,
+  "location_no": 4,
   "next_veh_id": null,
   "next_plate_no": "",
   "next_predict_sec": null,
-  "remain_seat": 44,
-  "flag": "PASS",
-  "tracking_samples": 1,
-  "min_predict_in_track": 660,
+  "remain_seat": null,
+  "flag": "",
+  "tracking_samples": 3,
+  "min_predict_in_track": 620,
   "daily_calls": 113,
   "confidence": "low",
-  "last_success": "2026-12-09T19:40:40+09:00",
+  "last_success": "2026-12-09T19:41:40+09:00",
   "state_reset": false,
-  "primary_source": "gbis_web",
-  "data_source": "gbis_web",
+  "primary_source": "kakao",
+  "data_source": "kakao",
   "source_attempts": [
     {
-      "source": "gbis_web",
+      "source": "kakao",
       "ok": true
     }
   ],
@@ -51,18 +51,18 @@
       "last_success": "2026-12-09T19:38:40+09:00"
     },
     "gbis_web": {
-      "calls": 72,
-      "ok": 69,
+      "calls": 73,
+      "ok": 70,
       "fail": 3,
       "consec_fail": 0,
-      "last_success": "2026-12-09T19:40:40+09:00"
+      "last_success": "2026-12-09T19:41:10+09:00"
     },
     "kakao": {
-      "calls": 76,
-      "ok": 76,
+      "calls": 77,
+      "ok": 77,
       "fail": 0,
       "consec_fail": 0,
-      "last_success": "2026-12-09T19:39:40+09:00"
+      "last_success": "2026-12-09T19:41:40+09:00"
     },
     "naver": {
       "calls": 75,
@@ -77,23 +77,23 @@
     "vehicles": 4,
     "waiting_vehicles": 1,
     "passes": 0,
-    "calls": 219,
-    "request_duration_sec": 0.588,
-    "last_success": "2026-12-09T19:40:42+09:00"
+    "calls": 220,
+    "request_duration_sec": 0.977,
+    "last_success": "2026-12-09T19:41:42+09:00"
   },
   "consecutive_connect_timeouts": 0,
   "collect_window": "16:00-22:00",
   "poll_interval_sec": 30,
-  "api_request_started_at": "2026-12-09T19:40:40+09:00",
-  "api_response_received_at": "2026-12-09T19:40:41+09:00",
-  "api_request_duration_sec": 0.988,
+  "api_request_started_at": "2026-12-09T19:41:40+09:00",
+  "api_response_received_at": "2026-12-09T19:41:41+09:00",
+  "api_request_duration_sec": 0.736,
   "publish_interval_sec": 60,
   "urgent_publication": true,
   "publication_reason": "api_horizon",
   "runtime_schema_version": 2,
   "model_status": "ready",
   "model_trained_through": "2026-12-08",
-  "publish_prepared_at": "2026-12-09T10:40:45.551044+00:00",
-  "poll_to_publish_prepare_sec": 5.551,
+  "publish_prepared_at": "2026-12-09T10:41:45.301995+00:00",
+  "poll_to_publish_prepare_sec": 5.302,
   "publication_stage": "prepared_not_deployed"
 }
