@@ -1,0 +1,32 @@
+name: garmin sync workflow tests
+
+# garmin-weight 수집 워크플로의 셸 스텝 테스트. 수집 코드 자체의 테스트는 zzskm/zzskm.github.io에 있다.
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/garmin_*.yml'
+      - 'tests/test_garmin_*.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/garmin_*.yml'
+      - 'tests/test_garmin_*.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+      # 표준 라이브러리와 러너의 bash·git·openssl·jq만 쓴다.
+      - name: Workflow step tests
+        env:
+          PYTHONUTF8: '1'
+        run: python -m unittest tests.test_garmin_sync_workflow -v
