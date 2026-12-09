@@ -4,7 +4,7 @@ name: bus data squash
 # 주 1회 최신 트리 하나만 남긴다(bus-arrival/scripts/squash_data.sh). 파일 내용과 Pages 주소는 그대로다.
 on:
   schedule:
-    # 일요일 03:17 KST(토 18:17 UTC): 평일 16:00~22:00 수집과 외부 cron(평일)이 없는 때.
+    # 일요일 03:17 KST(토 18:17 UTC): 평일 16:00~23:00 수집과 외부 cron(평일)이 없는 때.
     - cron: '17 18 * * 6'
   workflow_dispatch:
 

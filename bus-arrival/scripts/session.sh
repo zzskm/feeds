@@ -9,7 +9,7 @@
 #   BUS_DATA_REL         BUS_DATA_REPO 안의 데이터 폴더 경로 (기본: bus-arrival)
 #   BUS_SESSION_MINUTES  세션 최대 길이(분, 기본 330 · 잡 타임아웃 안쪽으로 제한)
 #   BUS_PUBLISH_SECONDS  커밋 주기(초, 기본 300)
-#   BUS_WINDOW           수집 시간대 (scrape.py 가 읽음, 기본 16:00-22:00)
+#   BUS_WINDOW           수집 시간대 (scrape.py 가 읽음, 기본 16:00-23:00)
 #   BUS_MAX_CONNECT_TIMEOUTS  연속 연결 시간 초과 후 runner 교체 (기본 8회)
 set -uo pipefail
 

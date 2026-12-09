@@ -219,6 +219,11 @@ class BusArrivalGateTests(unittest.TestCase):
         self.assertEqual(SCRAPER.gate_decision(self.at(21, 59), "16:00-22:00")["reason"], "ok")
         self.assertEqual(SCRAPER.gate_decision(self.at(22, 0), "16:00-22:00")["reason"], "after_window")
 
+    def test_default_window_runs_until_23(self):
+        self.assertEqual(SCRAPER.COLLECT_WINDOW, "16:00-23:00")
+        self.assertEqual(SCRAPER.gate_decision(self.at(22, 30))["reason"], "ok")
+        self.assertEqual(SCRAPER.gate_decision(self.at(23, 0))["reason"], "after_window")
+
     def test_holidays_come_from_holidays_json(self):
         # 2026 추석 연휴는 휴일, 2025 추석 날짜(2026-10-06)는 평일이다
         self.assertEqual(SCRAPER.gate_decision(self.at(17, 0, dt.date(2026, 9, 25)))["reason"], "holiday")
