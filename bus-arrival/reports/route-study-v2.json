@@ -18,21 +18,21 @@
       "sta_order": 8,
       "observed_days": 30,
       "vehicle_events": 624,
-      "labelled_events": 589,
-      "matched": 341,
+      "labelled_events": 590,
+      "matched": 342,
       "nonmatched": 248,
-      "censored": 35,
-      "proxy_hit_rate": 0.579,
+      "censored": 34,
+      "proxy_hit_rate": 0.58,
       "target_absent_at_first_signal": 350,
       "simultaneous_eta_pairs": 274,
       "candidate_eta_before_target_eta": 156,
       "median_simultaneous_lead_min": 0.97,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 268,
-        "candidate_hit_rate": 0.586,
-        "time_only_hit_rate": 0.664,
-        "difference_pp": -7.8,
+        "test_events": 269,
+        "candidate_hit_rate": 0.587,
+        "time_only_hit_rate": 0.665,
+        "difference_pp": -7.7,
         "train_days": 18,
         "test_days": 12
       },
@@ -764,5 +764,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-09T20:13:45.579862+09:00"
+  "generated_at": "2026-12-09T20:14:46.195661+09:00"
 }
