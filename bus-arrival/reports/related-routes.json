@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 153761,
+  "signals_count": 153853,
   "target_estimated_arrivals_count": 482,
   "candidate_routes": [
     {
@@ -28,9 +28,9 @@
       "route_name": "370",
       "sta_order": 9,
       "observed_days": 31,
-      "vehicle_signals": 164,
+      "vehicle_signals": 165,
       "followed_by_3100_within_20m": 119,
-      "follow_rate": 0.726,
+      "follow_rate": 0.721,
       "target_coverage": 0.413,
       "median_lead_minutes": 7.98,
       "min_lead_minutes": 0.78,
@@ -108,20 +108,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000044,
-      "route_name": "350",
-      "sta_order": 62,
-      "observed_days": 31,
-      "vehicle_signals": 623,
-      "followed_by_3100_within_20m": 372,
-      "follow_rate": 0.597,
-      "target_coverage": 0.51,
-      "median_lead_minutes": 8.96,
-      "min_lead_minutes": 0.02,
-      "max_lead_minutes": 19.98,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000146,
       "route_name": "누리2",
       "sta_order": 24,
@@ -133,6 +119,20 @@
       "median_lead_minutes": 9.6,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.9,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000044,
+      "route_name": "350",
+      "sta_order": 62,
+      "observed_days": 31,
+      "vehicle_signals": 624,
+      "followed_by_3100_within_20m": 372,
+      "follow_rate": 0.596,
+      "target_coverage": 0.51,
+      "median_lead_minutes": 8.96,
+      "min_lead_minutes": 0.02,
+      "max_lead_minutes": 19.98,
       "sufficient_for_screening": true
     },
     {
@@ -197,10 +197,10 @@
       "sta_order": 4,
       "observed_days": 30,
       "vehicle_signals": 113,
-      "followed_by_3100_within_20m": 64,
-      "follow_rate": 0.566,
+      "followed_by_3100_within_20m": 63,
+      "follow_rate": 0.558,
       "target_coverage": 0.215,
-      "median_lead_minutes": 9.15,
+      "median_lead_minutes": 9.13,
       "min_lead_minutes": 0.22,
       "max_lead_minutes": 19.92,
       "sufficient_for_screening": true
@@ -266,9 +266,9 @@
       "route_name": "9007",
       "sta_order": 16,
       "observed_days": 31,
-      "vehicle_signals": 451,
+      "vehicle_signals": 452,
       "followed_by_3100_within_20m": 226,
-      "follow_rate": 0.501,
+      "follow_rate": 0.5,
       "target_coverage": 0.675,
       "median_lead_minutes": 10.13,
       "min_lead_minutes": 0.03,
@@ -308,9 +308,9 @@
       "route_name": "66",
       "sta_order": 10,
       "observed_days": 31,
-      "vehicle_signals": 252,
+      "vehicle_signals": 253,
       "followed_by_3100_within_20m": 124,
-      "follow_rate": 0.492,
+      "follow_rate": 0.49,
       "target_coverage": 0.22,
       "median_lead_minutes": 10.36,
       "min_lead_minutes": 0.03,
@@ -346,20 +346,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 241223005,
-      "route_name": "602-1B",
-      "sta_order": 11,
-      "observed_days": 31,
-      "vehicle_signals": 285,
-      "followed_by_3100_within_20m": 132,
-      "follow_rate": 0.463,
-      "target_coverage": 0.213,
-      "median_lead_minutes": 7.09,
-      "min_lead_minutes": 0.22,
-      "max_lead_minutes": 20.0,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 200000314,
       "route_name": "4000",
       "sta_order": 47,
@@ -371,6 +357,20 @@
       "median_lead_minutes": 13.32,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.9,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 241223005,
+      "route_name": "602-1B",
+      "sta_order": 11,
+      "observed_days": 31,
+      "vehicle_signals": 285,
+      "followed_by_3100_within_20m": 131,
+      "follow_rate": 0.46,
+      "target_coverage": 0.213,
+      "median_lead_minutes": 6.98,
+      "min_lead_minutes": 0.22,
+      "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
     },
     {
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-10T17:25:23.424819+09:00"
+  "generated_at": "2026-12-10T17:27:28.724672+09:00"
 }
