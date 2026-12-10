@@ -11,13 +11,13 @@
   "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-10T17:49:31+09:00",
-  "last_success": "2026-12-10T17:49:31+09:00",
+  "last_poll": "2026-12-10T17:51:31+09:00",
+  "last_success": "2026-12-10T17:51:31+09:00",
   "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-10T17:50:31+09:00",
+  "next_poll_ts": "2026-12-10T17:52:31+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -37,12 +37,12 @@
     },
     "naver": {
       "date": "2026-12-10",
-      "calls": 46,
-      "ok": 46,
+      "calls": 47,
+      "ok": 47,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-10T17:45:31+09:00",
+      "last_success": "2026-12-10T17:51:31+09:00",
       "last_error": null
     },
     "gbis_web": {
@@ -57,12 +57,12 @@
     },
     "kakao": {
       "date": "2026-12-10",
-      "calls": 41,
-      "ok": 41,
+      "calls": 42,
+      "ok": 42,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-10T17:45:31+09:00",
+      "last_success": "2026-12-10T17:50:31+09:00",
       "last_error": null
     }
   },
@@ -80,38 +80,35 @@
     "204001378": "2026-12-10T17:45:32+09:00"
   },
   "rotation": {
-    "bag": [
-      "kakao",
-      "naver"
-    ]
+    "bag": []
   },
   "gbis_web": {
     "date": "2026-12-10",
-    "calls": 97,
-    "last_call": "2026-12-10T17:49:31+09:00",
+    "calls": 99,
+    "last_call": "2026-12-10T17:51:31+09:00",
     "consec_fail": 0,
     "skip_until": null,
-    "last_success": "2026-12-10T17:49:33+09:00",
+    "last_success": "2026-12-10T17:51:33+09:00",
     "positions": {
       "204001378": {
-        "order": 6,
-        "bus_position": "2",
-        "ts": "2026-12-10T17:49:33+09:00"
+        "order": 7,
+        "bus_position": "1",
+        "ts": "2026-12-10T17:51:33+09:00"
       },
       "204001377": {
-        "order": 11,
+        "order": 13,
         "bus_position": "2",
-        "ts": "2026-12-10T17:49:33+09:00"
+        "ts": "2026-12-10T17:51:33+09:00"
       },
       "204003591": {
         "order": 22,
         "bus_position": "1",
-        "ts": "2026-12-10T17:49:33+09:00"
+        "ts": "2026-12-10T17:51:33+09:00"
       },
       "204001379": {
         "order": 32,
         "bus_position": "2",
-        "ts": "2026-12-10T17:49:33+09:00"
+        "ts": "2026-12-10T17:51:33+09:00"
       }
     }
   }
