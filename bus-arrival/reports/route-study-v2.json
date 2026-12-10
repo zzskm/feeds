@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 3886,
+  "observed_station_list_polls": 3888,
   "prediction_poll_days": 57,
-  "discarded_signal_rows": 99117,
+  "discarded_signal_rows": 99176,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -121,16 +121,16 @@
       "route_name": "315",
       "sta_order": 13,
       "observed_days": 31,
-      "vehicle_events": 454,
+      "vehicle_events": 455,
       "labelled_events": 431,
       "matched": 254,
       "nonmatched": 177,
-      "censored": 23,
+      "censored": 24,
       "proxy_hit_rate": 0.589,
       "target_absent_at_first_signal": 245,
-      "simultaneous_eta_pairs": 209,
-      "candidate_eta_before_target_eta": 120,
-      "median_simultaneous_lead_min": 1.18,
+      "simultaneous_eta_pairs": 210,
+      "candidate_eta_before_target_eta": 121,
+      "median_simultaneous_lead_min": 1.19,
       "forward_date_test": {
         "status": "screening_only",
         "test_events": 205,
@@ -693,16 +693,16 @@
       "route_name": "6011",
       "sta_order": 23,
       "observed_days": 6,
-      "vehicle_events": 83,
+      "vehicle_events": 84,
       "labelled_events": 75,
       "matched": 42,
       "nonmatched": 33,
-      "censored": 8,
+      "censored": 9,
       "proxy_hit_rate": 0.56,
       "target_absent_at_first_signal": 45,
-      "simultaneous_eta_pairs": 38,
-      "candidate_eta_before_target_eta": 28,
-      "median_simultaneous_lead_min": 3.14,
+      "simultaneous_eta_pairs": 39,
+      "candidate_eta_before_target_eta": 29,
+      "median_simultaneous_lead_min": 2.7,
       "forward_date_test": {
         "status": "insufficient_days",
         "test_events": 0,
@@ -764,5 +764,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-10T18:32:37.297699+09:00"
+  "generated_at": "2026-12-10T18:33:36.114744+09:00"
 }
