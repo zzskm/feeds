@@ -689,6 +689,30 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 233000392,
+      "route_name": "6011",
+      "sta_order": 23,
+      "observed_days": 6,
+      "vehicle_events": 77,
+      "labelled_events": 72,
+      "matched": 41,
+      "nonmatched": 31,
+      "censored": 5,
+      "proxy_hit_rate": 0.569,
+      "target_absent_at_first_signal": 44,
+      "simultaneous_eta_pairs": 33,
+      "candidate_eta_before_target_eta": 24,
+      "median_simultaneous_lead_min": 4.48,
+      "forward_date_test": {
+        "status": "insufficient_days",
+        "test_events": 0,
+        "candidate_hit_rate": null,
+        "time_only_hit_rate": null,
+        "difference_pp": null
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 241215008,
       "route_name": "73-2",
       "sta_order": 28,
@@ -711,30 +735,6 @@
         "difference_pp": -8.3,
         "train_days": 13,
         "test_days": 10
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 233000392,
-      "route_name": "6011",
-      "sta_order": 23,
-      "observed_days": 6,
-      "vehicle_events": 77,
-      "labelled_events": 71,
-      "matched": 40,
-      "nonmatched": 31,
-      "censored": 6,
-      "proxy_hit_rate": 0.563,
-      "target_absent_at_first_signal": 44,
-      "simultaneous_eta_pairs": 33,
-      "candidate_eta_before_target_eta": 24,
-      "median_simultaneous_lead_min": 4.48,
-      "forward_date_test": {
-        "status": "insufficient_days",
-        "test_events": 0,
-        "candidate_hit_rate": null,
-        "time_only_hit_rate": null,
-        "difference_pp": null
       },
       "eligible_for_alert_use": false
     },
@@ -764,5 +764,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-10T17:36:06.994975+09:00"
+  "generated_at": "2026-12-10T17:37:05.759399+09:00"
 }
