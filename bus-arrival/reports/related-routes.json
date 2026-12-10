@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 157782,
+  "signals_count": 157816,
   "target_estimated_arrivals_count": 490,
   "candidate_routes": [
     {
@@ -66,20 +66,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000007,
-      "route_name": "357",
-      "sta_order": 92,
-      "observed_days": 31,
-      "vehicle_signals": 277,
-      "followed_by_3100_within_20m": 170,
-      "follow_rate": 0.614,
-      "target_coverage": 0.517,
-      "median_lead_minutes": 9.59,
-      "min_lead_minutes": 0.22,
-      "max_lead_minutes": 19.98,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 228000179,
       "route_name": "101",
       "sta_order": 76,
@@ -105,6 +91,20 @@
       "median_lead_minutes": 9.22,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.97,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000007,
+      "route_name": "357",
+      "sta_order": 92,
+      "observed_days": 31,
+      "vehicle_signals": 277,
+      "followed_by_3100_within_20m": 169,
+      "follow_rate": 0.61,
+      "target_coverage": 0.514,
+      "median_lead_minutes": 9.63,
+      "min_lead_minutes": 0.22,
+      "max_lead_minutes": 19.98,
       "sufficient_for_screening": true
     },
     {
@@ -192,20 +192,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000017,
-      "route_name": "55",
-      "sta_order": 8,
-      "observed_days": 31,
-      "vehicle_signals": 652,
-      "followed_by_3100_within_20m": 364,
-      "follow_rate": 0.558,
-      "target_coverage": 0.769,
-      "median_lead_minutes": 9.09,
-      "min_lead_minutes": 0.0,
-      "max_lead_minutes": 20.0,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 241215006,
       "route_name": "73-1",
       "sta_order": 4,
@@ -217,6 +203,20 @@
       "median_lead_minutes": 9.17,
       "min_lead_minutes": 0.22,
       "max_lead_minutes": 19.92,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000017,
+      "route_name": "55",
+      "sta_order": 8,
+      "observed_days": 31,
+      "vehicle_signals": 652,
+      "followed_by_3100_within_20m": 363,
+      "follow_rate": 0.557,
+      "target_coverage": 0.765,
+      "median_lead_minutes": 9.08,
+      "min_lead_minutes": 0.0,
+      "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
     },
     {
@@ -267,10 +267,10 @@
       "sta_order": 84,
       "observed_days": 31,
       "vehicle_signals": 277,
-      "followed_by_3100_within_20m": 140,
-      "follow_rate": 0.505,
-      "target_coverage": 0.456,
-      "median_lead_minutes": 9.16,
+      "followed_by_3100_within_20m": 139,
+      "follow_rate": 0.502,
+      "target_coverage": 0.452,
+      "median_lead_minutes": 9.0,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.92,
       "sufficient_for_screening": true
@@ -309,10 +309,10 @@
       "sta_order": 10,
       "observed_days": 31,
       "vehicle_signals": 256,
-      "followed_by_3100_within_20m": 128,
-      "follow_rate": 0.5,
-      "target_coverage": 0.224,
-      "median_lead_minutes": 10.09,
+      "followed_by_3100_within_20m": 127,
+      "follow_rate": 0.496,
+      "target_coverage": 0.221,
+      "median_lead_minutes": 10.33,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -379,10 +379,10 @@
       "sta_order": 16,
       "observed_days": 31,
       "vehicle_signals": 228,
-      "followed_by_3100_within_20m": 100,
-      "follow_rate": 0.439,
-      "target_coverage": 0.265,
-      "median_lead_minutes": 7.81,
+      "followed_by_3100_within_20m": 99,
+      "follow_rate": 0.434,
+      "target_coverage": 0.262,
+      "median_lead_minutes": 8.0,
       "min_lead_minutes": 0.17,
       "max_lead_minutes": 19.78,
       "sufficient_for_screening": true
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-10T21:46:54.843095+09:00"
+  "generated_at": "2026-12-10T21:49:02.392312+09:00"
 }
