@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 3944,
+  "observed_station_list_polls": 3945,
   "prediction_poll_days": 57,
-  "discarded_signal_rows": 100540,
+  "discarded_signal_rows": 100564,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -764,5 +764,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-10T21:02:26.442705+09:00"
+  "generated_at": "2026-12-10T21:03:23.256552+09:00"
 }
