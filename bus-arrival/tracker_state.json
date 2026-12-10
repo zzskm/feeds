@@ -4,20 +4,20 @@
   "cur_vid": 204001378,
   "cur_plate": "경기70아7046",
   "first_seen": "2026-12-10T21:01:17+09:00",
-  "last_seen": "2026-12-10T21:03:17+09:00",
-  "min_predict": 437,
+  "last_seen": "2026-12-10T21:04:17+09:00",
+  "min_predict": 415,
   "max_predict": 560,
-  "samples": 5,
-  "last_predict": 490,
-  "last_state_cd": 2,
+  "samples": 7,
+  "last_predict": 420,
+  "last_state_cd": null,
   "consec_fail": 0,
   "last_flag": "PASS",
   "miss_count": 0,
-  "last_poll": "2026-12-10T21:03:17+09:00",
-  "last_success": "2026-12-10T21:03:17+09:00",
+  "last_poll": "2026-12-10T21:04:17+09:00",
+  "last_success": "2026-12-10T21:04:17+09:00",
   "last_location": 2,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-10T21:03:47+09:00",
+  "next_poll_ts": "2026-12-10T21:04:47+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -37,22 +37,22 @@
     },
     "naver": {
       "date": "2026-12-10",
-      "calls": 120,
-      "ok": 120,
+      "calls": 121,
+      "ok": 121,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-10T21:01:47+09:00",
+      "last_success": "2026-12-10T21:03:47+09:00",
       "last_error": null
     },
     "gbis_web": {
       "date": "2026-12-10",
-      "calls": 107,
-      "ok": 88,
+      "calls": 108,
+      "ok": 89,
       "fail": 19,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-10T21:02:17+09:00",
+      "last_success": "2026-12-10T21:04:17+09:00",
       "last_error": null
     },
     "kakao": {
@@ -80,13 +80,16 @@
     "204001377": "2026-12-10T20:43:18+09:00"
   },
   "rotation": {
-    "bag": []
+    "bag": [
+      "official",
+      "kakao"
+    ]
   },
   "gbis_web": {
     "date": "2026-12-10",
-    "calls": 261,
-    "last_call": "2026-12-10T21:03:17+09:00",
-    "consec_fail": 0,
+    "calls": 262,
+    "last_call": "2026-12-10T21:04:17+09:00",
+    "consec_fail": 1,
     "skip_until": null,
     "last_success": "2026-12-10T21:03:20+09:00",
     "positions": {
