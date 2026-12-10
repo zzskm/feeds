@@ -17284,3 +17284,5 @@ ts_kst,vehId,plateNo,predict_sec,remain_seat,state_cd,flag,location_no,source
 2026-12-10T20:22:17+09:00,204003591,경기70아6517,30,41,,,1,naver
 2026-12-10T20:22:47+09:00,204003591,경기70아6517,0,,,,1,kakao
 2026-12-10T20:23:17+09:00,,,,,,PASS,,official
+2026-12-10T20:24:17+09:00,,,,,,,,kakao
+2026-12-10T20:25:17+09:00,,,,,,PASS,,gbis_web
