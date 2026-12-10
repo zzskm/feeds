@@ -17064,3 +17064,5 @@ ts_kst,vehId,plateNo,predict_sec,remain_seat,state_cd,flag,location_no,source
 2026-12-10T17:45:32+09:00,,,,,,,,naver
 2026-12-10T17:46:37+09:00,,,,,,PASS,,official
 2026-12-10T17:47:31+09:00,,,,,,PASS,,official
+2026-12-10T17:48:31+09:00,,,,,,PASS,,gbis_web
+2026-12-10T17:49:31+09:00,,,,,,PASS,,official
