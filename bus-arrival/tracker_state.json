@@ -1,23 +1,23 @@
 {
   "date": "2026-12-11",
-  "daily_calls": 57,
+  "daily_calls": 59,
   "cur_vid": 204003593,
   "cur_plate": "경기70아6519",
   "first_seen": "2026-12-11T17:30:27+09:00",
-  "last_seen": "2026-12-11T17:32:27+09:00",
-  "min_predict": 910,
+  "last_seen": "2026-12-11T17:33:33+09:00",
+  "min_predict": 903,
   "max_predict": 1200,
-  "samples": 5,
-  "last_predict": 910,
-  "last_state_cd": null,
+  "samples": 7,
+  "last_predict": 1094,
+  "last_state_cd": 2,
   "consec_fail": 0,
-  "last_flag": "",
+  "last_flag": "PASS",
   "miss_count": 0,
-  "last_poll": "2026-12-11T17:32:27+09:00",
-  "last_success": "2026-12-11T17:32:27+09:00",
-  "last_location": 3,
+  "last_poll": "2026-12-11T17:33:33+09:00",
+  "last_success": "2026-12-11T17:33:33+09:00",
+  "last_location": 2,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-11T17:32:57+09:00",
+  "next_poll_ts": "2026-12-11T17:33:57+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -27,12 +27,12 @@
   "sources": {
     "official": {
       "date": "2026-12-11",
-      "calls": 34,
-      "ok": 32,
+      "calls": 35,
+      "ok": 33,
       "fail": 2,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T17:30:57+09:00",
+      "last_success": "2026-12-11T17:33:27+09:00",
       "last_error": null
     },
     "naver": {
@@ -47,22 +47,25 @@
     },
     "gbis_web": {
       "date": "2026-12-11",
-      "calls": 28,
+      "calls": 29,
       "ok": 24,
-      "fail": 4,
-      "consec_fail": 0,
+      "fail": 5,
+      "consec_fail": 1,
       "skip_until": null,
       "last_success": "2026-12-11T17:31:27+09:00",
-      "last_error": null
+      "last_error": {
+        "kind": "timeout",
+        "phase": "connect"
+      }
     },
     "kakao": {
       "date": "2026-12-11",
-      "calls": 36,
-      "ok": 36,
+      "calls": 37,
+      "ok": 37,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T17:31:57+09:00",
+      "last_success": "2026-12-11T17:32:57+09:00",
       "last_error": null
     }
   },
@@ -80,35 +83,38 @@
     "204001378": "2026-12-11T17:15:21+09:00"
   },
   "rotation": {
-    "bag": []
+    "bag": [
+      "official",
+      "naver"
+    ]
   },
   "gbis_web": {
     "date": "2026-12-11",
-    "calls": 74,
-    "last_call": "2026-12-11T17:32:27+09:00",
-    "consec_fail": 1,
+    "calls": 75,
+    "last_call": "2026-12-11T17:33:33+09:00",
+    "consec_fail": 0,
     "skip_until": null,
-    "last_success": "2026-12-11T17:31:33+09:00",
+    "last_success": "2026-12-11T17:33:35+09:00",
     "positions": {
       "204003593": {
-        "order": 2,
+        "order": 4,
         "bus_position": "2",
-        "ts": "2026-12-11T17:31:33+09:00"
+        "ts": "2026-12-11T17:33:35+09:00"
       },
       "204001378": {
         "order": 8,
         "bus_position": "2",
-        "ts": "2026-12-11T17:31:33+09:00"
+        "ts": "2026-12-11T17:33:35+09:00"
       },
       "204001377": {
         "order": 16,
         "bus_position": "2",
-        "ts": "2026-12-11T17:31:33+09:00"
+        "ts": "2026-12-11T17:33:35+09:00"
       },
       "204003591": {
-        "order": 28,
+        "order": 30,
         "bus_position": "2",
-        "ts": "2026-12-11T17:31:33+09:00"
+        "ts": "2026-12-11T17:33:35+09:00"
       },
       "204001379": {
         "order": 37,
