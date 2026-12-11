@@ -95,7 +95,7 @@
     "quick_reappearance": 7,
     "overlapping_trip": 0,
     "alternate_source_rows": 4682,
-    "prediction_rows": 12642,
+    "prediction_rows": 12644,
     "arrival_rows": 316,
     "short_track_trips": 21,
     "reasons": {
@@ -108,7 +108,7 @@
     "matched_trips": 301,
     "eligible_trips": 283,
     "api_signal_trips": 3,
-    "no_bus_rows": 5794,
+    "no_bus_rows": 5796,
     "unmatched_vehicle_rows": 4682,
     "window_days": 42
   },
@@ -289,9 +289,9 @@
       }
     ]
   },
-  "generated_at": "2026-12-11T19:13:33.505162+09:00",
+  "generated_at": "2026-12-11T19:15:43.420975+09:00",
   "latest": {
-    "ts_kst": "2026-12-11T19:13:20+09:00",
+    "ts_kst": "2026-12-11T19:15:20+09:00",
     "vehId": "",
     "plateNo": "",
     "predict_sec": "",
@@ -317,9 +317,9 @@
     "min_predict_sec": 13,
     "avg_predict_sec": 538
   },
-  "prediction_samples": 17752,
+  "prediction_samples": 17754,
   "valid_prediction_samples": 9357,
-  "no_bus_samples": 8337,
+  "no_bus_samples": 8339,
   "invalid_samples": 58,
   "arrival_records": 523,
   "departure_reasons": {
@@ -612,28 +612,6 @@
     }
   },
   "recent_predictions": [
-    {
-      "ts_kst": "2026-12-11T18:53:42+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "PASS",
-      "location_no": "",
-      "source": "official"
-    },
-    {
-      "ts_kst": "2026-12-11T18:54:42+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "",
-      "location_no": "",
-      "source": "kakao"
-    },
     {
       "ts_kst": "2026-12-11T18:55:42+09:00",
       "vehId": "",
@@ -933,6 +911,28 @@
     },
     {
       "ts_kst": "2026-12-11T19:13:20+09:00",
+      "vehId": "",
+      "plateNo": "",
+      "predict_sec": "",
+      "remain_seat": "",
+      "state_cd": "",
+      "flag": "",
+      "location_no": "",
+      "source": "naver"
+    },
+    {
+      "ts_kst": "2026-12-11T19:14:20+09:00",
+      "vehId": "",
+      "plateNo": "",
+      "predict_sec": "",
+      "remain_seat": "",
+      "state_cd": "",
+      "flag": "",
+      "location_no": "",
+      "source": "kakao"
+    },
+    {
+      "ts_kst": "2026-12-11T19:15:20+09:00",
       "vehId": "",
       "plateNo": "",
       "predict_sec": "",
