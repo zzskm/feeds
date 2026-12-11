@@ -95,7 +95,7 @@
     "quick_reappearance": 7,
     "overlapping_trip": 0,
     "alternate_source_rows": 4649,
-    "prediction_rows": 12582,
+    "prediction_rows": 12584,
     "arrival_rows": 314,
     "short_track_trips": 21,
     "reasons": {
@@ -109,7 +109,7 @@
     "eligible_trips": 281,
     "api_signal_trips": 3,
     "no_bus_rows": 5761,
-    "unmatched_vehicle_rows": 4672,
+    "unmatched_vehicle_rows": 4674,
     "window_days": 42
   },
   "historical_alerts": {
@@ -289,36 +289,36 @@
       }
     ]
   },
-  "generated_at": "2026-12-11T18:27:11.894385+09:00",
+  "generated_at": "2026-12-11T18:28:06.606517+09:00",
   "latest": {
-    "ts_kst": "2026-12-11T18:27:10+09:00",
+    "ts_kst": "2026-12-11T18:28:04+09:00",
     "vehId": "204003592",
     "plateNo": "경기70아6518",
-    "predict_sec": "167",
-    "remain_seat": "41",
+    "predict_sec": "48",
+    "remain_seat": "",
     "state_cd": "",
     "flag": "",
     "location_no": "1",
-    "source": "naver"
+    "source": "kakao"
   },
   "latest_valid": {
-    "ts_kst": "2026-12-11T18:27:10+09:00",
+    "ts_kst": "2026-12-11T18:28:04+09:00",
     "vehId": "204003592",
     "plateNo": "경기70아6518",
-    "predict_sec": "167",
-    "remain_seat": "41",
+    "predict_sec": "48",
+    "remain_seat": "",
     "state_cd": "",
     "flag": "",
     "location_no": "1",
-    "source": "naver"
+    "source": "kakao"
   },
   "today": {
-    "samples": 113,
+    "samples": 115,
     "min_predict_sec": 13,
-    "avg_predict_sec": 594
+    "avg_predict_sec": 587
   },
-  "prediction_samples": 17692,
-  "valid_prediction_samples": 9331,
+  "prediction_samples": 17694,
+  "valid_prediction_samples": 9333,
   "no_bus_samples": 8304,
   "invalid_samples": 57,
   "arrival_records": 521,
@@ -606,34 +606,12 @@
       "avg_predict_sec": 443
     },
     "2026-12-11": {
-      "samples": 113,
+      "samples": 115,
       "min_predict_sec": 13,
-      "avg_predict_sec": 594
+      "avg_predict_sec": 587
     }
   },
   "recent_predictions": [
-    {
-      "ts_kst": "2026-12-11T18:08:49+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "",
-      "location_no": "",
-      "source": "naver"
-    },
-    {
-      "ts_kst": "2026-12-11T18:09:43+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "PASS",
-      "location_no": "",
-      "source": "official"
-    },
     {
       "ts_kst": "2026-12-11T18:10:46+09:00",
       "vehId": "",
@@ -941,6 +919,28 @@
       "flag": "",
       "location_no": "1",
       "source": "naver"
+    },
+    {
+      "ts_kst": "2026-12-11T18:27:34+09:00",
+      "vehId": "204003592",
+      "plateNo": "경기70아6518",
+      "predict_sec": "272",
+      "remain_seat": "41",
+      "state_cd": "0",
+      "flag": "PASS",
+      "location_no": "1",
+      "source": "official"
+    },
+    {
+      "ts_kst": "2026-12-11T18:28:04+09:00",
+      "vehId": "204003592",
+      "plateNo": "경기70아6518",
+      "predict_sec": "48",
+      "remain_seat": "",
+      "state_cd": "",
+      "flag": "",
+      "location_no": "1",
+      "source": "kakao"
     }
   ],
   "recent_arrivals": [
