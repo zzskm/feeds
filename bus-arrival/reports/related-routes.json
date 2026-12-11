@@ -7,7 +7,7 @@
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
   "signals_count": 158570,
-  "target_estimated_arrivals_count": 492,
+  "target_estimated_arrivals_count": 493,
   "candidate_routes": [
     {
       "route_id": 241215008,
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-11T16:00:06.999990+09:00"
+  "generated_at": "2026-12-11T16:01:07.906452+09:00"
 }
