@@ -11,13 +11,13 @@
   "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-11T20:07:17+09:00",
-  "last_success": "2026-12-11T20:07:17+09:00",
+  "last_poll": "2026-12-11T20:09:17+09:00",
+  "last_success": "2026-12-11T20:09:17+09:00",
   "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-11T20:08:17+09:00",
+  "next_poll_ts": "2026-12-11T20:10:17+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -37,21 +37,21 @@
     },
     "naver": {
       "date": "2026-12-11",
-      "calls": 103,
-      "ok": 103,
+      "calls": 104,
+      "ok": 104,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T20:05:17+09:00",
+      "last_success": "2026-12-11T20:09:17+09:00",
       "last_error": null
     },
     "gbis_web": {
       "date": "2026-12-11",
-      "calls": 56,
+      "calls": 57,
       "ok": 34,
-      "fail": 22,
-      "consec_fail": 4,
-      "skip_until": "2026-12-11T20:06:17+09:00",
+      "fail": 23,
+      "consec_fail": 5,
+      "skip_until": "2026-12-11T20:18:17+09:00",
       "last_success": "2026-12-11T19:37:17+09:00",
       "last_error": {
         "kind": "timeout",
@@ -60,12 +60,12 @@
     },
     "kakao": {
       "date": "2026-12-11",
-      "calls": 99,
-      "ok": 99,
+      "calls": 100,
+      "ok": 100,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T20:06:17+09:00",
+      "last_success": "2026-12-11T20:08:17+09:00",
       "last_error": null
     }
   },
@@ -84,15 +84,17 @@
   },
   "rotation": {
     "bag": [
+      "kakao",
+      "official",
       "gbis_web"
     ]
   },
   "gbis_web": {
     "date": "2026-12-11",
-    "calls": 135,
-    "last_call": "2026-12-11T19:59:17+09:00",
-    "consec_fail": 3,
-    "skip_until": "2026-12-11T20:09:17+09:00",
+    "calls": 136,
+    "last_call": "2026-12-11T20:09:17+09:00",
+    "consec_fail": 4,
+    "skip_until": "2026-12-11T20:19:17+09:00",
     "last_success": "2026-12-11T19:56:24+09:00",
     "positions": {
       "204003591": {
