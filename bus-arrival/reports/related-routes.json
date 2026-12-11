@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 161453,
+  "signals_count": 161493,
   "target_estimated_arrivals_count": 497,
   "candidate_routes": [
     {
@@ -80,20 +80,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000007,
-      "route_name": "357",
-      "sta_order": 92,
-      "observed_days": 32,
-      "vehicle_signals": 284,
-      "followed_by_3100_within_20m": 172,
-      "follow_rate": 0.606,
-      "target_coverage": 0.512,
-      "median_lead_minutes": 9.59,
-      "min_lead_minutes": 0.22,
-      "max_lead_minutes": 19.98,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000163,
       "route_name": "310",
       "sta_order": 40,
@@ -105,6 +91,20 @@
       "median_lead_minutes": 9.68,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.97,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000007,
+      "route_name": "357",
+      "sta_order": 92,
+      "observed_days": 32,
+      "vehicle_signals": 285,
+      "followed_by_3100_within_20m": 172,
+      "follow_rate": 0.604,
+      "target_coverage": 0.512,
+      "median_lead_minutes": 9.59,
+      "min_lead_minutes": 0.22,
+      "max_lead_minutes": 19.98,
       "sufficient_for_screening": true
     },
     {
@@ -168,9 +168,9 @@
       "route_name": "380",
       "sta_order": 82,
       "observed_days": 32,
-      "vehicle_signals": 363,
+      "vehicle_signals": 364,
       "followed_by_3100_within_20m": 210,
-      "follow_rate": 0.579,
+      "follow_rate": 0.577,
       "target_coverage": 0.575,
       "median_lead_minutes": 9.96,
       "min_lead_minutes": 0.08,
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-11T19:01:54.632530+09:00"
+  "generated_at": "2026-12-11T19:02:54.476340+09:00"
 }
