@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 163049,
+  "signals_count": 163083,
   "target_estimated_arrivals_count": 500,
   "candidate_routes": [
     {
@@ -71,10 +71,10 @@
       "sta_order": 76,
       "observed_days": 32,
       "vehicle_signals": 289,
-      "followed_by_3100_within_20m": 178,
-      "follow_rate": 0.616,
+      "followed_by_3100_within_20m": 177,
+      "follow_rate": 0.612,
       "target_coverage": 0.516,
-      "median_lead_minutes": 9.6,
+      "median_lead_minutes": 9.58,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.95,
       "sufficient_for_screening": true
@@ -276,20 +276,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000070,
-      "route_name": "9007",
-      "sta_order": 16,
-      "observed_days": 32,
-      "vehicle_signals": 479,
-      "followed_by_3100_within_20m": 239,
-      "follow_rate": 0.499,
-      "target_coverage": 0.671,
-      "median_lead_minutes": 10.23,
-      "min_lead_minutes": 0.03,
-      "max_lead_minutes": 19.93,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 241255002,
       "route_name": "66",
       "sta_order": 10,
@@ -301,6 +287,20 @@
       "median_lead_minutes": 10.38,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 20.0,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000070,
+      "route_name": "9007",
+      "sta_order": 16,
+      "observed_days": 32,
+      "vehicle_signals": 479,
+      "followed_by_3100_within_20m": 238,
+      "follow_rate": 0.497,
+      "target_coverage": 0.668,
+      "median_lead_minutes": 10.18,
+      "min_lead_minutes": 0.03,
+      "max_lead_minutes": 19.93,
       "sufficient_for_screening": true
     },
     {
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-11T20:31:49.932140+09:00"
+  "generated_at": "2026-12-11T20:32:51.718972+09:00"
 }
