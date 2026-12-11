@@ -95,7 +95,7 @@
     "quick_reappearance": 7,
     "overlapping_trip": 0,
     "alternate_source_rows": 4765,
-    "prediction_rows": 12927,
+    "prediction_rows": 12928,
     "arrival_rows": 323,
     "short_track_trips": 21,
     "reasons": {
@@ -108,7 +108,7 @@
     "matched_trips": 308,
     "eligible_trips": 290,
     "api_signal_trips": 3,
-    "no_bus_rows": 5957,
+    "no_bus_rows": 5958,
     "unmatched_vehicle_rows": 4765,
     "window_days": 42
   },
@@ -289,9 +289,9 @@
       }
     ]
   },
-  "generated_at": "2026-12-11T22:58:58.119884+09:00",
+  "generated_at": "2026-12-11T23:00:30.643249+09:00",
   "latest": {
-    "ts_kst": "2026-12-11T22:58:29+09:00",
+    "ts_kst": "2026-12-11T22:59:29+09:00",
     "vehId": "",
     "plateNo": "",
     "predict_sec": "",
@@ -299,7 +299,7 @@
     "state_cd": "",
     "flag": "PASS",
     "location_no": "",
-    "source": "official"
+    "source": "gbis_web"
   },
   "latest_valid": {
     "ts_kst": "2026-12-11T22:36:58+09:00",
@@ -317,9 +317,9 @@
     "min_predict_sec": 4,
     "avg_predict_sec": 451
   },
-  "prediction_samples": 18037,
+  "prediction_samples": 18038,
   "valid_prediction_samples": 9476,
-  "no_bus_samples": 8500,
+  "no_bus_samples": 8501,
   "invalid_samples": 61,
   "arrival_records": 530,
   "departure_reasons": {
@@ -612,17 +612,6 @@
     }
   },
   "recent_predictions": [
-    {
-      "ts_kst": "2026-12-11T22:33:28+09:00",
-      "vehId": "204003591",
-      "plateNo": "경기70아6517",
-      "predict_sec": "298",
-      "remain_seat": "44",
-      "state_cd": "2",
-      "flag": "PASS",
-      "location_no": "1",
-      "source": "official"
-    },
     {
       "ts_kst": "2026-12-11T22:33:58+09:00",
       "vehId": "204003591",
@@ -941,6 +930,17 @@
       "flag": "PASS",
       "location_no": "",
       "source": "official"
+    },
+    {
+      "ts_kst": "2026-12-11T22:59:29+09:00",
+      "vehId": "",
+      "plateNo": "",
+      "predict_sec": "",
+      "remain_seat": "",
+      "state_cd": "",
+      "flag": "PASS",
+      "location_no": "",
+      "source": "gbis_web"
     }
   ],
   "recent_arrivals": [
