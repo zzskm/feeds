@@ -4,20 +4,20 @@
   "cur_vid": 204003591,
   "cur_plate": "경기70아6517",
   "first_seen": "2026-12-11T19:41:22+09:00",
-  "last_seen": "2026-12-11T19:41:22+09:00",
-  "min_predict": 589,
-  "max_predict": 589,
-  "samples": 1,
-  "last_predict": 589,
-  "last_state_cd": 2,
+  "last_seen": "2026-12-11T19:42:23+09:00",
+  "min_predict": 574,
+  "max_predict": 653,
+  "samples": 3,
+  "last_predict": 653,
+  "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-11T19:41:22+09:00",
-  "last_success": "2026-12-11T19:41:22+09:00",
-  "last_location": 4,
+  "last_poll": "2026-12-11T19:42:23+09:00",
+  "last_success": "2026-12-11T19:42:23+09:00",
+  "last_location": 3,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-11T19:41:47+09:00",
+  "next_poll_ts": "2026-12-11T19:42:47+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -37,20 +37,20 @@
     },
     "naver": {
       "date": "2026-12-11",
-      "calls": 91,
-      "ok": 91,
+      "calls": 92,
+      "ok": 92,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T19:39:17+09:00",
+      "last_success": "2026-12-11T19:42:17+09:00",
       "last_error": null
     },
     "gbis_web": {
       "date": "2026-12-11",
-      "calls": 53,
+      "calls": 54,
       "ok": 34,
-      "fail": 19,
-      "consec_fail": 1,
+      "fail": 20,
+      "consec_fail": 2,
       "skip_until": null,
       "last_success": "2026-12-11T19:37:17+09:00",
       "last_error": {
@@ -60,12 +60,12 @@
     },
     "kakao": {
       "date": "2026-12-11",
-      "calls": 86,
-      "ok": 86,
+      "calls": 87,
+      "ok": 87,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T19:35:17+09:00",
+      "last_success": "2026-12-11T19:41:47+09:00",
       "last_error": null
     }
   },
@@ -84,7 +84,9 @@
   },
   "rotation": {
     "bag": [
-      "kakao"
+      "official",
+      "kakao",
+      "naver"
     ]
   },
   "gbis_web": {
