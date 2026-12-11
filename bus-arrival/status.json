@@ -1,26 +1,26 @@
 {
-  "last_poll": "2026-12-11T20:23:47+09:00",
-  "last_poll_local": "2026-12-11 20:23:48+09:00",
+  "last_poll": "2026-12-11T20:25:47+09:00",
+  "last_poll_local": "2026-12-11 20:25:49+09:00",
   "error": "no_bus",
   "secondary_station_id": 205000029,
   "secondary_mobile_no": "06004",
-  "daily_calls": 171,
-  "last_success": "2026-12-11T20:23:47+09:00",
-  "primary_source": "naver",
-  "data_source": "naver",
+  "daily_calls": 172,
+  "last_success": "2026-12-11T20:25:47+09:00",
+  "primary_source": "kakao",
+  "data_source": "kakao",
   "source_attempts": [
     {
-      "source": "naver",
+      "source": "kakao",
       "ok": true
     }
   ],
   "sources": {
     "official": {
-      "calls": 108,
-      "ok": 106,
+      "calls": 109,
+      "ok": 107,
       "fail": 2,
       "consec_fail": 0,
-      "last_success": "2026-12-11T20:19:47+09:00"
+      "last_success": "2026-12-11T20:24:47+09:00"
     },
     "gbis_web": {
       "calls": 58,
@@ -35,11 +35,11 @@
       }
     },
     "kakao": {
-      "calls": 108,
-      "ok": 108,
+      "calls": 109,
+      "ok": 109,
       "fail": 0,
       "consec_fail": 0,
-      "last_success": "2026-12-11T20:22:47+09:00"
+      "last_success": "2026-12-11T20:25:47+09:00"
     },
     "naver": {
       "calls": 111,
@@ -60,16 +60,16 @@
   "consecutive_connect_timeouts": 0,
   "collect_window": "16:00-23:00",
   "poll_interval_sec": 60,
-  "api_request_started_at": "2026-12-11T20:23:47+09:00",
-  "api_response_received_at": "2026-12-11T20:23:48+09:00",
-  "api_request_duration_sec": 0.736,
+  "api_request_started_at": "2026-12-11T20:25:47+09:00",
+  "api_response_received_at": "2026-12-11T20:25:49+09:00",
+  "api_request_duration_sec": 1.176,
   "publish_interval_sec": 120,
   "urgent_publication": false,
   "publication_reason": "normal",
   "runtime_schema_version": 2,
   "model_status": "ready",
   "model_trained_through": "2026-12-10",
-  "publish_prepared_at": "2026-12-11T11:24:12.190844+00:00",
-  "poll_to_publish_prepare_sec": 25.191,
+  "publish_prepared_at": "2026-12-11T11:26:20.914099+00:00",
+  "poll_to_publish_prepare_sec": 33.914,
   "publication_stage": "prepared_not_deployed"
 }
