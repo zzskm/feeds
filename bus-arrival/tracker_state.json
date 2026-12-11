@@ -11,13 +11,13 @@
   "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-11T18:09:43+09:00",
-  "last_success": "2026-12-11T18:09:43+09:00",
+  "last_poll": "2026-12-11T18:11:46+09:00",
+  "last_success": "2026-12-11T18:11:46+09:00",
   "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-11T18:10:43+09:00",
+  "next_poll_ts": "2026-12-11T18:12:46+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -37,12 +37,12 @@
     },
     "naver": {
       "date": "2026-12-11",
-      "calls": 53,
-      "ok": 53,
+      "calls": 55,
+      "ok": 55,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-11T18:08:43+09:00",
+      "last_success": "2026-12-11T18:11:46+09:00",
       "last_error": null
     },
     "gbis_web": {
@@ -84,7 +84,9 @@
   },
   "rotation": {
     "bag": [
-      "naver"
+      "gbis_web",
+      "official",
+      "kakao"
     ]
   },
   "gbis_web": {
