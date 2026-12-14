@@ -1,33 +1,33 @@
 {
-  "last_poll": "2026-12-14T19:24:14+09:00",
-  "last_poll_local": "2026-12-14 19:24:20+09:00",
+  "last_poll": "2026-12-14T19:26:14+09:00",
+  "last_poll_local": "2026-12-14 19:26:15+09:00",
   "error": "no_bus",
   "secondary_station_id": 205000029,
   "secondary_mobile_no": "06004",
-  "daily_calls": 118,
-  "last_success": "2026-12-14T19:24:14+09:00",
-  "primary_source": "kakao",
-  "data_source": "kakao",
+  "daily_calls": 119,
+  "last_success": "2026-12-14T19:26:14+09:00",
+  "primary_source": "station_list",
+  "data_source": "official",
   "source_attempts": [
     {
-      "source": "kakao",
+      "source": "official",
       "ok": true
     }
   ],
   "sources": {
     "official": {
-      "calls": 73,
-      "ok": 73,
+      "calls": 74,
+      "ok": 74,
       "fail": 0,
       "consec_fail": 0,
-      "last_success": "2026-12-14T19:23:14+09:00"
+      "last_success": "2026-12-14T19:26:14+09:00"
     },
     "gbis_web": {
-      "calls": 74,
-      "ok": 73,
+      "calls": 75,
+      "ok": 74,
       "fail": 1,
       "consec_fail": 0,
-      "last_success": "2026-12-14T19:20:14+09:00"
+      "last_success": "2026-12-14T19:25:14+09:00"
     },
     "kakao": {
       "calls": 76,
@@ -46,28 +46,26 @@
   },
   "gbis_web": {
     "ok": false,
-    "error_detail": {
-      "kind": "timeout",
-      "phase": "connect"
-    },
-    "consec_fail": 2,
-    "calls": 194,
-    "request_duration_sec": 5.619,
+    "skipped": "backoff",
+    "retry_after": "2026-12-14T19:35:14+09:00",
+    "consec_fail": 3,
+    "calls": 195,
     "last_success": "2026-12-14T19:22:16+09:00"
   },
+  "station_route_count": 29,
   "consecutive_connect_timeouts": 0,
   "collect_window": "16:00-23:00",
   "poll_interval_sec": 60,
-  "api_request_started_at": "2026-12-14T19:24:14+09:00",
-  "api_response_received_at": "2026-12-14T19:24:15+09:00",
-  "api_request_duration_sec": 0.831,
+  "api_request_started_at": "2026-12-14T19:26:14+09:00",
+  "api_response_received_at": "2026-12-14T19:26:15+09:00",
+  "api_request_duration_sec": 0.975,
   "publish_interval_sec": 120,
   "urgent_publication": false,
   "publication_reason": "normal",
   "runtime_schema_version": 2,
   "model_status": "ready",
   "model_trained_through": "2026-12-11",
-  "publish_prepared_at": "2026-12-14T10:24:58.290210+00:00",
-  "poll_to_publish_prepare_sec": 44.29,
+  "publish_prepared_at": "2026-12-14T10:27:05.691994+00:00",
+  "poll_to_publish_prepare_sec": 51.692,
   "publication_stage": "prepared_not_deployed"
 }
