@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 167337,
+  "signals_count": 167382,
   "target_estimated_arrivals_count": 509,
   "candidate_routes": [
     {
@@ -365,11 +365,11 @@
       "sta_order": 11,
       "observed_days": 33,
       "vehicle_signals": 305,
-      "followed_by_3100_within_20m": 135,
-      "follow_rate": 0.443,
-      "target_coverage": 0.208,
-      "median_lead_minutes": 6.98,
-      "min_lead_minutes": 0.03,
+      "followed_by_3100_within_20m": 134,
+      "follow_rate": 0.439,
+      "target_coverage": 0.204,
+      "median_lead_minutes": 7.09,
+      "min_lead_minutes": 0.22,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
     },
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-14T18:32:08.724603+09:00"
+  "generated_at": "2026-12-14T18:33:08.042572+09:00"
 }
