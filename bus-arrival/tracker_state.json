@@ -1,25 +1,25 @@
 {
   "date": "2026-12-14",
-  "daily_calls": 212,
-  "cur_vid": 204001378,
-  "cur_plate": "경기70아7046",
-  "first_seen": "2026-12-14T22:01:50+09:00",
-  "last_seen": "2026-12-14T22:09:50+09:00",
-  "min_predict": 31,
-  "max_predict": 1053,
-  "samples": 17,
-  "last_predict": 31,
+  "daily_calls": 214,
+  "cur_vid": null,
+  "cur_plate": "",
+  "first_seen": null,
+  "last_seen": null,
+  "min_predict": 99999,
+  "max_predict": -1,
+  "samples": 0,
+  "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "",
+  "last_flag": "PASS",
   "miss_count": 0,
-  "last_poll": "2026-12-14T22:09:50+09:00",
-  "last_success": "2026-12-14T22:09:50+09:00",
-  "last_location": 1,
+  "last_poll": "2026-12-14T22:10:20+09:00",
+  "last_success": "2026-12-14T22:10:20+09:00",
+  "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-14T22:10:20+09:00",
-  "near_stall_since": "2026-12-14T22:09:20+09:00",
-  "near_stall_predict": 157,
+  "next_poll_ts": "2026-12-14T22:11:20+09:00",
+  "near_stall_since": null,
+  "near_stall_predict": null,
   "connection_health": {
     "session_id": "7f3a4c977a5e4ad489d53933913f7789",
     "consecutive_timeouts": 0
@@ -27,12 +27,12 @@
   "sources": {
     "official": {
       "date": "2026-12-14",
-      "calls": 133,
-      "ok": 133,
+      "calls": 134,
+      "ok": 134,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-14T22:09:20+09:00",
+      "last_success": "2026-12-14T22:10:20+09:00",
       "last_error": null
     },
     "naver": {
@@ -77,11 +77,10 @@
     "경기70아6228": 204000138
   },
   "recent_closed": {
-    "204001377": "2026-12-14T21:40:45+09:00"
+    "204001378": "2026-12-14T22:10:20+09:00"
   },
   "rotation": {
     "bag": [
-      "official",
       "kakao",
       "gbis_web"
     ]
