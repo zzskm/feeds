@@ -668,11 +668,11 @@
       "sta_order": 23,
       "observed_days": 9,
       "vehicle_events": 128,
-      "labelled_events": 119,
-      "matched": 68,
+      "labelled_events": 120,
+      "matched": 69,
       "nonmatched": 51,
-      "censored": 9,
-      "proxy_hit_rate": 0.571,
+      "censored": 8,
+      "proxy_hit_rate": 0.575,
       "target_absent_at_first_signal": 66,
       "simultaneous_eta_pairs": 62,
       "candidate_eta_before_target_eta": 44,
@@ -766,5 +766,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-15T19:16:30.124721+09:00"
+  "generated_at": "2026-12-15T19:18:40.081711+09:00"
 }
