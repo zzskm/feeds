@@ -19030,3 +19030,5 @@ ts_kst,vehId,plateNo,predict_sec,remain_seat,state_cd,flag,location_no,source
 2026-12-15T20:44:13+09:00,,,,,,PASS,,official
 2026-12-15T20:45:13+09:00,,,,,,,,kakao
 2026-12-15T20:46:13+09:00,,,,,,,,naver
+2026-12-15T20:47:13+09:00,,,,,,,,kakao
+2026-12-15T20:48:13+09:00,,,,,,PASS,,official
