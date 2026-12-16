@@ -96,21 +96,21 @@
       "sta_order": 30,
       "observed_days": 35,
       "vehicle_events": 601,
-      "labelled_events": 552,
-      "matched": 298,
+      "labelled_events": 553,
+      "matched": 299,
       "nonmatched": 254,
-      "censored": 49,
-      "proxy_hit_rate": 0.54,
+      "censored": 48,
+      "proxy_hit_rate": 0.541,
       "target_absent_at_first_signal": 306,
       "simultaneous_eta_pairs": 295,
       "candidate_eta_before_target_eta": 221,
       "median_simultaneous_lead_min": 5.53,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 237,
-        "candidate_hit_rate": 0.527,
-        "time_only_hit_rate": 0.617,
-        "difference_pp": -8.9,
+        "test_events": 238,
+        "candidate_hit_rate": 0.529,
+        "time_only_hit_rate": 0.618,
+        "difference_pp": -8.8,
         "train_days": 21,
         "test_days": 14
       },
@@ -299,6 +299,32 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 228000179,
+      "route_name": "101",
+      "sta_order": 76,
+      "observed_days": 35,
+      "vehicle_events": 313,
+      "labelled_events": 290,
+      "matched": 170,
+      "nonmatched": 120,
+      "censored": 23,
+      "proxy_hit_rate": 0.586,
+      "target_absent_at_first_signal": 186,
+      "simultaneous_eta_pairs": 127,
+      "candidate_eta_before_target_eta": 81,
+      "median_simultaneous_lead_min": 1.87,
+      "forward_date_test": {
+        "status": "screening_only",
+        "test_events": 131,
+        "candidate_hit_rate": 0.557,
+        "time_only_hit_rate": 0.642,
+        "difference_pp": -8.5,
+        "train_days": 21,
+        "test_days": 14
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 204000007,
       "route_name": "357",
       "sta_order": 92,
@@ -345,32 +371,6 @@
         "candidate_hit_rate": 0.554,
         "time_only_hit_rate": 0.582,
         "difference_pp": -2.8,
-        "train_days": 21,
-        "test_days": 14
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 228000179,
-      "route_name": "101",
-      "sta_order": 76,
-      "observed_days": 35,
-      "vehicle_events": 313,
-      "labelled_events": 289,
-      "matched": 169,
-      "nonmatched": 120,
-      "censored": 24,
-      "proxy_hit_rate": 0.585,
-      "target_absent_at_first_signal": 186,
-      "simultaneous_eta_pairs": 127,
-      "candidate_eta_before_target_eta": 81,
-      "median_simultaneous_lead_min": 1.87,
-      "forward_date_test": {
-        "status": "screening_only",
-        "test_events": 130,
-        "candidate_hit_rate": 0.554,
-        "time_only_hit_rate": 0.641,
-        "difference_pp": -8.7,
         "train_days": 21,
         "test_days": 14
       },
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-16T17:31:33.000223+09:00"
+  "generated_at": "2026-12-16T17:31:48.696472+09:00"
 }
