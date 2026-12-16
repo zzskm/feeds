@@ -11,13 +11,13 @@
   "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-16T17:18:44+09:00",
-  "last_success": "2026-12-16T17:18:44+09:00",
+  "last_poll": "2026-12-16T17:20:43+09:00",
+  "last_success": "2026-12-16T17:20:43+09:00",
   "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-16T17:19:43+09:00",
+  "next_poll_ts": "2026-12-16T17:21:43+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -57,12 +57,12 @@
     },
     "kakao": {
       "date": "2026-12-16",
-      "calls": 27,
-      "ok": 27,
+      "calls": 29,
+      "ok": 29,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-16T17:17:13+09:00",
+      "last_success": "2026-12-16T17:20:43+09:00",
       "last_error": null
     }
   },
@@ -81,36 +81,38 @@
   },
   "rotation": {
     "bag": [
-      "kakao"
+      "gbis_web",
+      "official",
+      "naver"
     ]
   },
   "gbis_web": {
     "date": "2026-12-16",
-    "calls": 78,
-    "last_call": "2026-12-16T17:18:13+09:00",
+    "calls": 80,
+    "last_call": "2026-12-16T17:20:43+09:00",
     "consec_fail": 0,
     "skip_until": null,
-    "last_success": "2026-12-16T17:18:15+09:00",
+    "last_success": "2026-12-16T17:20:44+09:00",
     "positions": {
       "204001377": {
-        "order": 5,
+        "order": 6,
         "bus_position": "2",
-        "ts": "2026-12-16T17:18:15+09:00"
+        "ts": "2026-12-16T17:20:44+09:00"
       },
       "204003591": {
         "order": 15,
         "bus_position": "2",
-        "ts": "2026-12-16T17:18:15+09:00"
+        "ts": "2026-12-16T17:20:44+09:00"
       },
       "204001379": {
         "order": 27,
         "bus_position": "2",
-        "ts": "2026-12-16T17:18:15+09:00"
+        "ts": "2026-12-16T17:20:44+09:00"
       },
       "204003592": {
-        "order": 36,
+        "order": 39,
         "bus_position": "2",
-        "ts": "2026-12-16T17:18:15+09:00"
+        "ts": "2026-12-16T17:20:44+09:00"
       }
     }
   }
