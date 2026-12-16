@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 180991,
+  "signals_count": 181028,
   "target_estimated_arrivals_count": 539,
   "candidate_routes": [
     {
@@ -29,10 +29,10 @@
       "sta_order": 9,
       "observed_days": 35,
       "vehicle_signals": 191,
-      "followed_by_3100_within_20m": 140,
-      "follow_rate": 0.733,
-      "target_coverage": 0.405,
-      "median_lead_minutes": 8.41,
+      "followed_by_3100_within_20m": 139,
+      "follow_rate": 0.728,
+      "target_coverage": 0.402,
+      "median_lead_minutes": 8.45,
       "min_lead_minutes": 0.78,
       "max_lead_minutes": 19.97,
       "sufficient_for_screening": true
@@ -127,10 +127,10 @@
       "sta_order": 24,
       "observed_days": 35,
       "vehicle_signals": 319,
-      "followed_by_3100_within_20m": 192,
-      "follow_rate": 0.602,
-      "target_coverage": 0.504,
-      "median_lead_minutes": 9.75,
+      "followed_by_3100_within_20m": 191,
+      "follow_rate": 0.599,
+      "target_coverage": 0.501,
+      "median_lead_minutes": 9.83,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.9,
       "sufficient_for_screening": true
@@ -224,9 +224,9 @@
       "route_name": "55",
       "sta_order": 8,
       "observed_days": 35,
-      "vehicle_signals": 744,
+      "vehicle_signals": 745,
       "followed_by_3100_within_20m": 413,
-      "follow_rate": 0.555,
+      "follow_rate": 0.554,
       "target_coverage": 0.77,
       "median_lead_minutes": 9.5,
       "min_lead_minutes": 0.0,
@@ -253,10 +253,10 @@
       "sta_order": 10,
       "observed_days": 35,
       "vehicle_signals": 292,
-      "followed_by_3100_within_20m": 154,
-      "follow_rate": 0.527,
-      "target_coverage": 0.236,
-      "median_lead_minutes": 9.68,
+      "followed_by_3100_within_20m": 153,
+      "follow_rate": 0.524,
+      "target_coverage": 0.233,
+      "median_lead_minutes": 9.5,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-16T20:26:43.745016+09:00"
+  "generated_at": "2026-12-16T20:28:50.357736+09:00"
 }
