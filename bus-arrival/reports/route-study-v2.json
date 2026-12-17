@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 4675,
+  "observed_station_list_polls": 4676,
   "prediction_poll_days": 62,
-  "discarded_signal_rows": 118733,
+  "discarded_signal_rows": 118758,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -69,16 +69,16 @@
       "route_name": "330",
       "sta_order": 51,
       "observed_days": 36,
-      "vehicle_events": 655,
+      "vehicle_events": 656,
       "labelled_events": 603,
       "matched": 308,
       "nonmatched": 295,
-      "censored": 52,
+      "censored": 53,
       "proxy_hit_rate": 0.511,
       "target_absent_at_first_signal": 379,
-      "simultaneous_eta_pairs": 276,
-      "candidate_eta_before_target_eta": 188,
-      "median_simultaneous_lead_min": 2.6,
+      "simultaneous_eta_pairs": 277,
+      "candidate_eta_before_target_eta": 189,
+      "median_simultaneous_lead_min": 2.62,
       "forward_date_test": {
         "status": "screening_only",
         "test_events": 278,
@@ -303,16 +303,16 @@
       "route_name": "101",
       "sta_order": 76,
       "observed_days": 36,
-      "vehicle_events": 326,
+      "vehicle_events": 327,
       "labelled_events": 302,
       "matched": 177,
       "nonmatched": 125,
-      "censored": 24,
+      "censored": 25,
       "proxy_hit_rate": 0.586,
       "target_absent_at_first_signal": 192,
-      "simultaneous_eta_pairs": 134,
+      "simultaneous_eta_pairs": 135,
       "candidate_eta_before_target_eta": 86,
-      "median_simultaneous_lead_min": 1.78,
+      "median_simultaneous_lead_min": 1.7,
       "forward_date_test": {
         "status": "screening_only",
         "test_events": 143,
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-17T19:07:54.219491+09:00"
+  "generated_at": "2026-12-17T19:08:54.892831+09:00"
 }
