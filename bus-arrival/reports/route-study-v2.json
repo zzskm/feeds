@@ -44,10 +44,10 @@
       "sta_order": 62,
       "observed_days": 36,
       "vehicle_events": 737,
-      "labelled_events": 693,
-      "matched": 372,
+      "labelled_events": 694,
+      "matched": 373,
       "nonmatched": 321,
-      "censored": 44,
+      "censored": 43,
       "proxy_hit_rate": 0.537,
       "target_absent_at_first_signal": 392,
       "simultaneous_eta_pairs": 345,
@@ -55,10 +55,10 @@
       "median_simultaneous_lead_min": 4.07,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 309,
-        "candidate_hit_rate": 0.544,
-        "time_only_hit_rate": 0.595,
-        "difference_pp": -5.2,
+        "test_events": 310,
+        "candidate_hit_rate": 0.545,
+        "time_only_hit_rate": 0.596,
+        "difference_pp": -5.1,
         "train_days": 21,
         "test_days": 15
       },
@@ -70,10 +70,10 @@
       "sta_order": 51,
       "observed_days": 36,
       "vehicle_events": 643,
-      "labelled_events": 595,
-      "matched": 302,
+      "labelled_events": 596,
+      "matched": 303,
       "nonmatched": 293,
-      "censored": 48,
+      "censored": 47,
       "proxy_hit_rate": 0.508,
       "target_absent_at_first_signal": 372,
       "simultaneous_eta_pairs": 271,
@@ -81,10 +81,10 @@
       "median_simultaneous_lead_min": 2.67,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 270,
-        "candidate_hit_rate": 0.507,
-        "time_only_hit_rate": 0.592,
-        "difference_pp": -8.5,
+        "test_events": 271,
+        "candidate_hit_rate": 0.509,
+        "time_only_hit_rate": 0.593,
+        "difference_pp": -8.4,
         "train_days": 21,
         "test_days": 15
       },
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-17T17:06:16.150026+09:00"
+  "generated_at": "2026-12-17T17:07:17.165198+09:00"
 }
