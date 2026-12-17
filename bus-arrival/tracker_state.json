@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "daily_calls": 223,
+  "daily_calls": 224,
   "cur_vid": null,
   "cur_plate": "",
   "first_seen": null,
@@ -11,13 +11,13 @@
   "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-17T22:20:18+09:00",
-  "last_success": "2026-12-17T22:20:18+09:00",
+  "last_poll": "2026-12-17T22:22:25+09:00",
+  "last_success": "2026-12-17T22:22:25+09:00",
   "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-17T22:21:18+09:00",
+  "next_poll_ts": "2026-12-17T22:23:25+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -27,12 +27,12 @@
   "sources": {
     "official": {
       "date": "2026-12-17",
-      "calls": 138,
-      "ok": 138,
+      "calls": 139,
+      "ok": 139,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-17T22:18:18+09:00",
+      "last_success": "2026-12-17T22:21:25+09:00",
       "last_error": null
     },
     "naver": {
@@ -57,12 +57,12 @@
     },
     "kakao": {
       "date": "2026-12-17",
-      "calls": 137,
-      "ok": 137,
+      "calls": 138,
+      "ok": 138,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-17T22:16:18+09:00",
+      "last_success": "2026-12-17T22:22:25+09:00",
       "last_error": null
     }
   },
@@ -80,43 +80,40 @@
     "204001379": "2026-12-17T22:10:19+09:00"
   },
   "rotation": {
-    "bag": [
-      "official",
-      "kakao"
-    ]
+    "bag": []
   },
   "gbis_web": {
     "date": "2026-12-17",
-    "calls": 375,
-    "last_call": "2026-12-17T22:20:18+09:00",
+    "calls": 377,
+    "last_call": "2026-12-17T22:22:25+09:00",
     "consec_fail": 0,
     "skip_until": null,
-    "last_success": "2026-12-17T22:20:19+09:00",
+    "last_success": "2026-12-17T22:22:27+09:00",
     "positions": {
       "204001379": {
         "order": 8,
         "bus_position": "2",
-        "ts": "2026-12-17T22:20:19+09:00"
+        "ts": "2026-12-17T22:22:27+09:00"
       },
       "204003592": {
-        "order": 19,
-        "bus_position": "2",
-        "ts": "2026-12-17T22:20:19+09:00"
+        "order": 20,
+        "bus_position": "1",
+        "ts": "2026-12-17T22:22:27+09:00"
       },
       "204003593": {
-        "order": 28,
+        "order": 30,
         "bus_position": "2",
-        "ts": "2026-12-17T22:20:19+09:00"
+        "ts": "2026-12-17T22:22:27+09:00"
       },
       "204001378": {
         "order": 35,
         "bus_position": "2",
-        "ts": "2026-12-17T22:20:19+09:00"
+        "ts": "2026-12-17T22:22:27+09:00"
       },
       "204001377": {
         "order": 36,
         "bus_position": "2",
-        "ts": "2026-12-17T22:20:19+09:00"
+        "ts": "2026-12-17T22:22:27+09:00"
       },
       "204003591": {
         "order": 37,
