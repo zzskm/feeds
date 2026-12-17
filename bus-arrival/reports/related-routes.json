@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 188166,
+  "signals_count": 188199,
   "target_estimated_arrivals_count": 556,
   "candidate_routes": [
     {
@@ -71,10 +71,10 @@
       "sta_order": 76,
       "observed_days": 36,
       "vehicle_signals": 329,
-      "followed_by_3100_within_20m": 207,
-      "follow_rate": 0.629,
-      "target_coverage": 0.519,
-      "median_lead_minutes": 9.62,
+      "followed_by_3100_within_20m": 206,
+      "follow_rate": 0.626,
+      "target_coverage": 0.517,
+      "median_lead_minutes": 9.63,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.95,
       "sufficient_for_screening": true
@@ -99,10 +99,10 @@
       "sta_order": 62,
       "observed_days": 36,
       "vehicle_signals": 751,
-      "followed_by_3100_within_20m": 459,
-      "follow_rate": 0.611,
+      "followed_by_3100_within_20m": 458,
+      "follow_rate": 0.61,
       "target_coverage": 0.497,
-      "median_lead_minutes": 8.88,
+      "median_lead_minutes": 8.9,
       "min_lead_minutes": 0.02,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -122,20 +122,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000056,
-      "route_name": "4500",
-      "sta_order": 83,
-      "observed_days": 35,
-      "vehicle_signals": 227,
-      "followed_by_3100_within_20m": 138,
-      "follow_rate": 0.608,
-      "target_coverage": 0.381,
-      "median_lead_minutes": 10.21,
-      "min_lead_minutes": 0.08,
-      "max_lead_minutes": 19.55,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000163,
       "route_name": "310",
       "sta_order": 40,
@@ -150,6 +136,20 @@
       "sufficient_for_screening": true
     },
     {
+      "route_id": 204000056,
+      "route_name": "4500",
+      "sta_order": 83,
+      "observed_days": 35,
+      "vehicle_signals": 227,
+      "followed_by_3100_within_20m": 137,
+      "follow_rate": 0.604,
+      "target_coverage": 0.378,
+      "median_lead_minutes": 9.88,
+      "min_lead_minutes": 0.08,
+      "max_lead_minutes": 19.55,
+      "sufficient_for_screening": true
+    },
+    {
       "route_id": 204000039,
       "route_name": "330",
       "sta_order": 51,
@@ -161,20 +161,6 @@
       "median_lead_minutes": 8.9,
       "min_lead_minutes": 0.05,
       "max_lead_minutes": 19.98,
-      "sufficient_for_screening": true
-    },
-    {
-      "route_id": 233000392,
-      "route_name": "6011",
-      "sta_order": 23,
-      "observed_days": 11,
-      "vehicle_signals": 158,
-      "followed_by_3100_within_20m": 93,
-      "follow_rate": 0.589,
-      "target_coverage": 0.626,
-      "median_lead_minutes": 11.3,
-      "min_lead_minutes": 0.08,
-      "max_lead_minutes": 19.33,
       "sufficient_for_screening": true
     },
     {
@@ -203,6 +189,20 @@
       "median_lead_minutes": 9.89,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 20.0,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 233000392,
+      "route_name": "6011",
+      "sta_order": 23,
+      "observed_days": 11,
+      "vehicle_signals": 158,
+      "followed_by_3100_within_20m": 92,
+      "follow_rate": 0.582,
+      "target_coverage": 0.626,
+      "median_lead_minutes": 11.37,
+      "min_lead_minutes": 0.57,
+      "max_lead_minutes": 19.33,
       "sufficient_for_screening": true
     },
     {
@@ -309,9 +309,9 @@
       "sta_order": 16,
       "observed_days": 36,
       "vehicle_signals": 549,
-      "followed_by_3100_within_20m": 274,
-      "follow_rate": 0.499,
-      "target_coverage": 0.664,
+      "followed_by_3100_within_20m": 273,
+      "follow_rate": 0.497,
+      "target_coverage": 0.661,
       "median_lead_minutes": 10.0,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 19.93,
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-17T22:16:56.671163+09:00"
+  "generated_at": "2026-12-17T22:19:06.356538+09:00"
 }
