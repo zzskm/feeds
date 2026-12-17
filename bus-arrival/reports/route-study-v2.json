@@ -299,6 +299,32 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 204000007,
+      "route_name": "357",
+      "sta_order": 92,
+      "observed_days": 36,
+      "vehicle_events": 327,
+      "labelled_events": 305,
+      "matched": 163,
+      "nonmatched": 142,
+      "censored": 22,
+      "proxy_hit_rate": 0.534,
+      "target_absent_at_first_signal": 170,
+      "simultaneous_eta_pairs": 157,
+      "candidate_eta_before_target_eta": 108,
+      "median_simultaneous_lead_min": 2.28,
+      "forward_date_test": {
+        "status": "screening_only",
+        "test_events": 141,
+        "candidate_hit_rate": 0.539,
+        "time_only_hit_rate": 0.624,
+        "difference_pp": -8.5,
+        "train_days": 21,
+        "test_days": 15
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 228000179,
       "route_name": "101",
       "sta_order": 76,
@@ -318,32 +344,6 @@
         "test_events": 146,
         "candidate_hit_rate": 0.555,
         "time_only_hit_rate": 0.642,
-        "difference_pp": -8.7,
-        "train_days": 21,
-        "test_days": 15
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 204000007,
-      "route_name": "357",
-      "sta_order": 92,
-      "observed_days": 36,
-      "vehicle_events": 327,
-      "labelled_events": 304,
-      "matched": 162,
-      "nonmatched": 142,
-      "censored": 23,
-      "proxy_hit_rate": 0.533,
-      "target_absent_at_first_signal": 170,
-      "simultaneous_eta_pairs": 157,
-      "candidate_eta_before_target_eta": 108,
-      "median_simultaneous_lead_min": 2.28,
-      "forward_date_test": {
-        "status": "screening_only",
-        "test_events": 140,
-        "candidate_hit_rate": 0.536,
-        "time_only_hit_rate": 0.623,
         "difference_pp": -8.7,
         "train_days": 21,
         "test_days": 15
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-17T20:04:54.609156+09:00"
+  "generated_at": "2026-12-17T20:07:03.944846+09:00"
 }
