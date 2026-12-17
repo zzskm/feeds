@@ -18,20 +18,20 @@
       "sta_order": 8,
       "observed_days": 36,
       "vehicle_events": 750,
-      "labelled_events": 714,
+      "labelled_events": 715,
       "matched": 406,
-      "nonmatched": 308,
-      "censored": 36,
-      "proxy_hit_rate": 0.569,
+      "nonmatched": 309,
+      "censored": 35,
+      "proxy_hit_rate": 0.568,
       "target_absent_at_first_signal": 419,
       "simultaneous_eta_pairs": 331,
       "candidate_eta_before_target_eta": 181,
       "median_simultaneous_lead_min": 0.65,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 323,
-        "candidate_hit_rate": 0.557,
-        "time_only_hit_rate": 0.68,
+        "test_events": 324,
+        "candidate_hit_rate": 0.556,
+        "time_only_hit_rate": 0.678,
         "difference_pp": -12.3,
         "train_days": 21,
         "test_days": 15
@@ -247,6 +247,32 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 204000146,
+      "route_name": "누리2",
+      "sta_order": 24,
+      "observed_days": 36,
+      "vehicle_events": 321,
+      "labelled_events": 301,
+      "matched": 147,
+      "nonmatched": 154,
+      "censored": 20,
+      "proxy_hit_rate": 0.488,
+      "target_absent_at_first_signal": 179,
+      "simultaneous_eta_pairs": 142,
+      "candidate_eta_before_target_eta": 91,
+      "median_simultaneous_lead_min": 2.67,
+      "forward_date_test": {
+        "status": "screening_only",
+        "test_events": 139,
+        "candidate_hit_rate": 0.489,
+        "time_only_hit_rate": 0.552,
+        "difference_pp": -6.3,
+        "train_days": 21,
+        "test_days": 15
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 204000192,
       "route_name": "311",
       "sta_order": 84,
@@ -267,32 +293,6 @@
         "candidate_hit_rate": 0.638,
         "time_only_hit_rate": 0.656,
         "difference_pp": -1.9,
-        "train_days": 21,
-        "test_days": 15
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 204000146,
-      "route_name": "누리2",
-      "sta_order": 24,
-      "observed_days": 36,
-      "vehicle_events": 321,
-      "labelled_events": 300,
-      "matched": 147,
-      "nonmatched": 153,
-      "censored": 21,
-      "proxy_hit_rate": 0.49,
-      "target_absent_at_first_signal": 179,
-      "simultaneous_eta_pairs": 142,
-      "candidate_eta_before_target_eta": 91,
-      "median_simultaneous_lead_min": 2.67,
-      "forward_date_test": {
-        "status": "screening_only",
-        "test_events": 138,
-        "candidate_hit_rate": 0.493,
-        "time_only_hit_rate": 0.555,
-        "difference_pp": -6.2,
         "train_days": 21,
         "test_days": 15
       },
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-17T16:24:46.356956+09:00"
+  "generated_at": "2026-12-17T16:26:56.701255+09:00"
 }
