@@ -20929,3 +20929,4 @@ ts_kst,vehId,plateNo,predict_sec,remain_seat,state_cd,flag,location_no,source
 2026-12-18T21:58:45+09:00,,,,,,,,kakao
 2026-12-18T21:59:45+09:00,,,,,,PASS,,gbis_web
 2026-12-18T22:00:45+09:00,,,,,,,,naver
+2026-12-18T22:01:45+09:00,204003591,경기70아6517,503,44,2,PASS,3,official
