@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 189182,
+  "signals_count": 189224,
   "target_estimated_arrivals_count": 558,
   "candidate_routes": [
     {
@@ -42,9 +42,9 @@
       "route_name": "73-2",
       "sta_order": 29,
       "observed_days": 14,
-      "vehicle_signals": 52,
+      "vehicle_signals": 53,
       "followed_by_3100_within_20m": 37,
-      "follow_rate": 0.712,
+      "follow_rate": 0.698,
       "target_coverage": 0.2,
       "median_lead_minutes": 11.7,
       "min_lead_minutes": 0.05,
@@ -108,20 +108,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000044,
-      "route_name": "350",
-      "sta_order": 62,
-      "observed_days": 37,
-      "vehicle_signals": 757,
-      "followed_by_3100_within_20m": 457,
-      "follow_rate": 0.604,
-      "target_coverage": 0.494,
-      "median_lead_minutes": 8.88,
-      "min_lead_minutes": 0.02,
-      "max_lead_minutes": 20.0,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000146,
       "route_name": "누리2",
       "sta_order": 24,
@@ -136,13 +122,27 @@
       "sufficient_for_screening": true
     },
     {
+      "route_id": 204000044,
+      "route_name": "350",
+      "sta_order": 62,
+      "observed_days": 37,
+      "vehicle_signals": 758,
+      "followed_by_3100_within_20m": 457,
+      "follow_rate": 0.603,
+      "target_coverage": 0.494,
+      "median_lead_minutes": 8.88,
+      "min_lead_minutes": 0.02,
+      "max_lead_minutes": 20.0,
+      "sufficient_for_screening": true
+    },
+    {
       "route_id": 204000163,
       "route_name": "310",
       "sta_order": 40,
       "observed_days": 37,
-      "vehicle_signals": 397,
+      "vehicle_signals": 398,
       "followed_by_3100_within_20m": 238,
-      "follow_rate": 0.599,
+      "follow_rate": 0.598,
       "target_coverage": 0.5,
       "median_lead_minutes": 9.01,
       "min_lead_minutes": 0.0,
@@ -154,7 +154,7 @@
       "route_name": "330",
       "sta_order": 51,
       "observed_days": 37,
-      "vehicle_signals": 660,
+      "vehicle_signals": 661,
       "followed_by_3100_within_20m": 391,
       "follow_rate": 0.592,
       "target_coverage": 0.511,
@@ -418,5 +418,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-18T15:42:06.870600+09:00"
+  "generated_at": "2026-12-18T15:43:08.297825+09:00"
 }
