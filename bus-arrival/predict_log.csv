@@ -20362,3 +20362,4 @@ ts_kst,vehId,plateNo,predict_sec,remain_seat,state_cd,flag,location_no,source
 2026-12-17T22:57:31+09:00,,,,,,PASS,,official
 2026-12-17T22:58:31+09:00,,,,,,PASS,,gbis_web
 2026-12-17T22:59:31+09:00,,,,,,PASS,,gbis_web
+2026-12-18T15:00:02+09:00,204003591,경기70아6517,490,44,0,PASS,2,official
