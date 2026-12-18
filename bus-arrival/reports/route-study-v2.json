@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-18T22:15:06.034896+09:00"
+  "generated_at": "2026-12-18T22:17:14.447635+09:00"
 }
