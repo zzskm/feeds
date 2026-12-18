@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 4833,
+  "observed_station_list_polls": 4834,
   "prediction_poll_days": 63,
-  "discarded_signal_rows": 122612,
+  "discarded_signal_rows": 122639,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -96,10 +96,10 @@
       "sta_order": 30,
       "observed_days": 37,
       "vehicle_events": 647,
-      "labelled_events": 597,
-      "matched": 324,
+      "labelled_events": 598,
+      "matched": 325,
       "nonmatched": 273,
-      "censored": 50,
+      "censored": 49,
       "proxy_hit_rate": 0.543,
       "target_absent_at_first_signal": 326,
       "simultaneous_eta_pairs": 321,
@@ -107,10 +107,10 @@
       "median_simultaneous_lead_min": 4.98,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 261,
-        "candidate_hit_rate": 0.536,
-        "time_only_hit_rate": 0.624,
-        "difference_pp": -8.8,
+        "test_events": 262,
+        "candidate_hit_rate": 0.538,
+        "time_only_hit_rate": 0.625,
+        "difference_pp": -8.6,
         "train_days": 22,
         "test_days": 15
       },
@@ -174,21 +174,21 @@
       "sta_order": 82,
       "observed_days": 37,
       "vehicle_events": 432,
-      "labelled_events": 410,
-      "matched": 241,
+      "labelled_events": 411,
+      "matched": 242,
       "nonmatched": 169,
-      "censored": 22,
-      "proxy_hit_rate": 0.588,
+      "censored": 21,
+      "proxy_hit_rate": 0.589,
       "target_absent_at_first_signal": 238,
       "simultaneous_eta_pairs": 194,
       "candidate_eta_before_target_eta": 109,
       "median_simultaneous_lead_min": 0.82,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 180,
-        "candidate_hit_rate": 0.578,
+        "test_events": 181,
+        "candidate_hit_rate": 0.58,
         "time_only_hit_rate": 0.675,
-        "difference_pp": -9.7,
+        "difference_pp": -9.5,
         "train_days": 22,
         "test_days": 15
       },
@@ -325,6 +325,32 @@
       "eligible_for_alert_use": false
     },
     {
+      "route_id": 228000179,
+      "route_name": "101",
+      "sta_order": 76,
+      "observed_days": 37,
+      "vehicle_events": 337,
+      "labelled_events": 314,
+      "matched": 184,
+      "nonmatched": 130,
+      "censored": 23,
+      "proxy_hit_rate": 0.586,
+      "target_absent_at_first_signal": 198,
+      "simultaneous_eta_pairs": 139,
+      "candidate_eta_before_target_eta": 89,
+      "median_simultaneous_lead_min": 1.7,
+      "forward_date_test": {
+        "status": "screening_only",
+        "test_events": 143,
+        "candidate_hit_rate": 0.559,
+        "time_only_hit_rate": 0.641,
+        "difference_pp": -8.2,
+        "train_days": 22,
+        "test_days": 15
+      },
+      "eligible_for_alert_use": false
+    },
+    {
       "route_id": 204000007,
       "route_name": "357",
       "sta_order": 92,
@@ -345,32 +371,6 @@
         "candidate_hit_rate": 0.529,
         "time_only_hit_rate": 0.626,
         "difference_pp": -9.6,
-        "train_days": 22,
-        "test_days": 15
-      },
-      "eligible_for_alert_use": false
-    },
-    {
-      "route_id": 228000179,
-      "route_name": "101",
-      "sta_order": 76,
-      "observed_days": 37,
-      "vehicle_events": 337,
-      "labelled_events": 313,
-      "matched": 183,
-      "nonmatched": 130,
-      "censored": 24,
-      "proxy_hit_rate": 0.585,
-      "target_absent_at_first_signal": 198,
-      "simultaneous_eta_pairs": 139,
-      "candidate_eta_before_target_eta": 89,
-      "median_simultaneous_lead_min": 1.7,
-      "forward_date_test": {
-        "status": "screening_only",
-        "test_events": 142,
-        "candidate_hit_rate": 0.556,
-        "time_only_hit_rate": 0.641,
-        "difference_pp": -8.4,
         "train_days": 22,
         "test_days": 15
       },
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-18T18:35:35.297321+09:00"
+  "generated_at": "2026-12-18T18:37:43.146720+09:00"
 }
