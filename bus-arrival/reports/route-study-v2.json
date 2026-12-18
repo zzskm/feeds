@@ -18,10 +18,10 @@
       "sta_order": 8,
       "observed_days": 37,
       "vehicle_events": 793,
-      "labelled_events": 752,
-      "matched": 427,
+      "labelled_events": 753,
+      "matched": 428,
       "nonmatched": 325,
-      "censored": 41,
+      "censored": 40,
       "proxy_hit_rate": 0.568,
       "target_absent_at_first_signal": 443,
       "simultaneous_eta_pairs": 350,
@@ -29,10 +29,10 @@
       "median_simultaneous_lead_min": 0.64,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 334,
-        "candidate_hit_rate": 0.557,
+        "test_events": 335,
+        "candidate_hit_rate": 0.558,
         "time_only_hit_rate": 0.678,
-        "difference_pp": -12.1,
+        "difference_pp": -12.0,
         "train_days": 22,
         "test_days": 15
       },
@@ -174,21 +174,21 @@
       "sta_order": 82,
       "observed_days": 37,
       "vehicle_events": 434,
-      "labelled_events": 413,
-      "matched": 243,
+      "labelled_events": 414,
+      "matched": 244,
       "nonmatched": 170,
-      "censored": 21,
-      "proxy_hit_rate": 0.588,
+      "censored": 20,
+      "proxy_hit_rate": 0.589,
       "target_absent_at_first_signal": 239,
       "simultaneous_eta_pairs": 195,
       "candidate_eta_before_target_eta": 110,
       "median_simultaneous_lead_min": 0.87,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 183,
-        "candidate_hit_rate": 0.579,
+        "test_events": 184,
+        "candidate_hit_rate": 0.582,
         "time_only_hit_rate": 0.673,
-        "difference_pp": -9.3,
+        "difference_pp": -9.1,
         "train_days": 22,
         "test_days": 15
       },
@@ -768,5 +768,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-18T19:31:59.515719+09:00"
+  "generated_at": "2026-12-18T19:34:07.287889+09:00"
 }
