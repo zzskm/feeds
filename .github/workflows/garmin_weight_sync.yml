@@ -14,6 +14,10 @@ on:
         description: Last day to resync (YYYY-MM-DD, KST, not in the future). Empty means today. Use it to backfill in 30-day steps.
         required: false
         default: ""
+      payload:
+        description: Encrypted calendar note from me/dose/ (base64). Empty means sync only.
+        required: false
+        default: ""
   # 정각은 GitHub 예약 실행이 가장 밀리는 시각이라 분을 비킨다. 00:41, 06:41, 09:41, 12:11 KST.
   # 예약 실행은 1~12시간 늦게 시작한다. 아침에 잰 체중이 오전 안에 화면에 나오게 아침 슬롯을 둘 더 뒀다(2026-12-03).
   # 그래도 2026-12-10~11에는 아침 슬롯이 8~15시간 밀려 오후·저녁에 돌았다. 그래서 아침 수집은 외부 cron이 맡는다:
@@ -37,6 +41,8 @@ concurrency:
   group: ${{ github.workflow }}
   # 실행 중인 수집을 끊지 않는다. 뒤 실행은 앞 실행이 끝날 때까지 기다린다.
   cancel-in-progress: false
+  # 기본값은 대기 실행을 하나만 남기고 앞의 것을 취소한다. 메모(payload)를 든 실행이 뒤의 수집에 밀려 사라지지 않게 모두 줄 세운다.
+  queue: max
 
 permissions:
   contents: write
@@ -162,6 +168,20 @@ jobs:
             echo "::warning::garmin token cache could not be decrypted; using password"
           fi
 
+      # me/dose/에서 보낸 메모를 수집보다 먼저 저장해 이번 수집에 함께 반영한다. 로그인과 토큰 캐시는 수집과 같다.
+      # 실패해도 수집은 계속하고, 마지막 스텝이 실행을 실패로 표시한다.
+      - name: Add calendar note
+        id: note
+        if: github.event.inputs.payload != '' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        working-directory: site
+        run: python garmin-weight/scripts/add_garmin_note.py
+        env:
+          GARMIN_NOTE_PAYLOAD: ${{ github.event.inputs.payload }}
+          GARMIN_NOTE_PRIVATE_KEY: ${{ secrets.GARMIN_NOTE_PRIVATE_KEY }}
+          GARMIN_EMAIL: ${{ secrets.GARMIN_EMAIL }}
+          GARMIN_PASSWORD: ${{ secrets.GARMIN_PASSWORD }}
+
       # 입력 검증은 sync_garmin.py가 한다: 날 수 1~60, 실제로 있는 날짜, 미래 날짜 거절, CSV 첫 날짜 앞은 자름.
       # 4일 이상이면 보호 병합으로 돈다(값이 있던 칸을 비우거나 0으로 만들지 않는다). 그것도 스크립트가 정한다.
       # 여기서는 형태만 본다. 셸 산술은 08·099 같은 값을 8진수로 읽다 실패해 검사가 통째로 빠지므로 쓰지 않는다.
@@ -283,4 +303,11 @@ jobs:
           done
 
           echo "::error::Push still failing after $MAX_ATTEMPTS attempts"
+          exit 1
+
+      # 메모 저장이 실패했으면 수집 결과를 커밋한 뒤에 실패로 끝내 알림이 가게 한다.
+      - name: Report a failed note
+        if: ${{ !cancelled() && steps.note.outcome == 'failure' }}
+        run: |
+          echo "::error::calendar note was not saved; send it again from me/dose/"
           exit 1
