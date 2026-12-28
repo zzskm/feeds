@@ -7,7 +7,6 @@
     "fallback_sec": 660,
     "trained_through": "2026-12-24",
     "training_days": [
-      "2026-11-13",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -39,39 +38,39 @@
     ],
     "bins": {
       "global": {
-        "trips": 326,
-        "offset_sec": -703,
-        "mean_offset_sec": -82,
+        "trips": 314,
+        "offset_sec": -700,
+        "mean_offset_sec": -77,
         "method": "trip_lower_quantile"
       },
       "mid:last": {
-        "trips": 228,
-        "offset_sec": -306,
-        "mean_offset_sec": -73,
-        "method": "trip_lower_quantile"
-      },
-      "far:other": {
-        "trips": 174,
-        "offset_sec": -977,
-        "mean_offset_sec": -85,
-        "method": "trip_lower_quantile"
-      },
-      "far:last": {
-        "trips": 107,
-        "offset_sec": -1005,
-        "mean_offset_sec": -363,
+        "trips": 220,
+        "offset_sec": -302,
+        "mean_offset_sec": -70,
         "method": "trip_lower_quantile"
       },
       "near:last": {
-        "trips": 299,
+        "trips": 290,
         "offset_sec": -221,
         "mean_offset_sec": -19,
         "method": "trip_lower_quantile"
       },
+      "far:other": {
+        "trips": 168,
+        "offset_sec": -977,
+        "mean_offset_sec": -77,
+        "method": "trip_lower_quantile"
+      },
+      "far:last": {
+        "trips": 102,
+        "offset_sec": -1005,
+        "mean_offset_sec": -356,
+        "method": "trip_lower_quantile"
+      },
       "mid:other": {
-        "trips": 159,
-        "offset_sec": -186,
-        "mean_offset_sec": 27,
+        "trips": 155,
+        "offset_sec": -190,
+        "mean_offset_sec": 29,
         "method": "trip_lower_quantile"
       },
       "near:other": {
@@ -91,75 +90,244 @@
     "invalid_trip_interval": 0,
     "unmatched_trip": 0,
     "plate_mismatch": 0,
-    "invalid_trip_predictions": 42,
+    "invalid_trip_predictions": 40,
     "excluded_gap_or_reason": 7,
     "sample_count_mismatch": 0,
     "missing_endpoints": 0,
-    "quick_reappearance": 11,
+    "quick_reappearance": 10,
     "overlapping_trip": 0,
-    "alternate_source_rows": 6463,
-    "prediction_rows": 16316,
-    "arrival_rows": 385,
-    "short_track_trips": 22,
+    "alternate_source_rows": 6282,
+    "prediction_rows": 15832,
+    "arrival_rows": 370,
+    "short_track_trips": 20,
     "reasons": {
-      "estimated_arrival": 35,
-      "observed_arrival": 301,
+      "observed_arrival": 291,
+      "estimated_arrival": 32,
       "vanished": 7
     },
-    "matched_trips": 343,
-    "eligible_trips": 326,
+    "matched_trips": 330,
+    "eligible_trips": 314,
     "api_signal_trips": 3,
-    "no_bus_rows": 7677,
-    "unmatched_vehicle_rows": 6463,
+    "no_bus_rows": 7441,
+    "unmatched_vehicle_rows": 6283,
     "window_days": 42
   },
   "historical_alerts": {
-    "date": "2026-12-25",
-    "slots": [],
+    "date": "2026-12-28",
+    "slots": [
+      {
+        "id": "2026-12-28:2",
+        "earliest_arrival_ts": "2026-12-28T16:42:27+09:00",
+        "latest_arrival_ts": "2026-12-28T16:54:04+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:3",
+        "earliest_arrival_ts": "2026-12-28T17:12:55+09:00",
+        "latest_arrival_ts": "2026-12-28T17:21:01+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:4",
+        "earliest_arrival_ts": "2026-12-28T17:42:23+09:00",
+        "latest_arrival_ts": "2026-12-28T17:49:25+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:5",
+        "earliest_arrival_ts": "2026-12-28T18:29:31+09:00",
+        "latest_arrival_ts": "2026-12-28T18:34:43+09:00",
+        "sample_days": 5,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:7",
+        "earliest_arrival_ts": "2026-12-28T19:09:44+09:00",
+        "latest_arrival_ts": "2026-12-28T19:24:06+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:8",
+        "earliest_arrival_ts": "2026-12-28T19:49:06+09:00",
+        "latest_arrival_ts": "2026-12-28T19:57:13+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:9",
+        "earliest_arrival_ts": "2026-12-28T20:15:03+09:00",
+        "latest_arrival_ts": "2026-12-28T20:22:12+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:10",
+        "earliest_arrival_ts": "2026-12-28T20:37:55+09:00",
+        "latest_arrival_ts": "2026-12-28T20:43:05+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      },
+      {
+        "id": "2026-12-28:11",
+        "earliest_arrival_ts": "2026-12-28T21:07:48+09:00",
+        "latest_arrival_ts": "2026-12-28T21:10:41+09:00",
+        "sample_days": 6,
+        "margin_sec": 120
+      }
+    ],
     "source": "historical_not_realtime"
   },
   "schedule_eta": {
     "version": 1,
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "basis": "pooled_weekday_arrivals",
     "window_days": 28,
-    "observed_days": 0,
-    "min_days": null,
-    "status": "holiday",
+    "observed_days": 19,
+    "min_days": 10,
+    "status": "ready",
     "use": "shadow_not_consumed",
     "truth": "gbis_pass_interval_or_estimate_not_measured",
-    "slots": []
+    "slots": [
+      {
+        "id": "2026-12-28:0",
+        "expected_arrival_ts": "2026-12-28T16:00:34+09:00",
+        "early_arrival_ts": "2026-12-28T15:53:07+09:00",
+        "late_arrival_ts": "2026-12-28T16:05:38+09:00",
+        "sample_days": 16,
+        "runs": 16
+      },
+      {
+        "id": "2026-12-28:1",
+        "expected_arrival_ts": "2026-12-28T16:47:44+09:00",
+        "early_arrival_ts": "2026-12-28T16:44:07+09:00",
+        "late_arrival_ts": "2026-12-28T16:54:17+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:2",
+        "expected_arrival_ts": "2026-12-28T17:19:00+09:00",
+        "early_arrival_ts": "2026-12-28T17:14:12+09:00",
+        "late_arrival_ts": "2026-12-28T17:21:44+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:3",
+        "expected_arrival_ts": "2026-12-28T17:47:34+09:00",
+        "early_arrival_ts": "2026-12-28T17:43:55+09:00",
+        "late_arrival_ts": "2026-12-28T17:53:08+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:4",
+        "expected_arrival_ts": "2026-12-28T18:34:36+09:00",
+        "early_arrival_ts": "2026-12-28T18:27:04+09:00",
+        "late_arrival_ts": "2026-12-28T18:49:05+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:5",
+        "expected_arrival_ts": "2026-12-28T19:14:40+09:00",
+        "early_arrival_ts": "2026-12-28T19:11:19+09:00",
+        "late_arrival_ts": "2026-12-28T19:21:07+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:6",
+        "expected_arrival_ts": "2026-12-28T19:51:58+09:00",
+        "early_arrival_ts": "2026-12-28T19:50:43+09:00",
+        "late_arrival_ts": "2026-12-28T19:58:00+09:00",
+        "sample_days": 19,
+        "runs": 20
+      },
+      {
+        "id": "2026-12-28:7",
+        "expected_arrival_ts": "2026-12-28T20:21:54+09:00",
+        "early_arrival_ts": "2026-12-28T20:19:09+09:00",
+        "late_arrival_ts": "2026-12-28T20:25:20+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:8",
+        "expected_arrival_ts": "2026-12-28T20:40:12+09:00",
+        "early_arrival_ts": "2026-12-28T20:39:47+09:00",
+        "late_arrival_ts": "2026-12-28T20:41:39+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:9",
+        "expected_arrival_ts": "2026-12-28T21:10:28+09:00",
+        "early_arrival_ts": "2026-12-28T21:09:55+09:00",
+        "late_arrival_ts": "2026-12-28T21:13:58+09:00",
+        "sample_days": 19,
+        "runs": 19
+      },
+      {
+        "id": "2026-12-28:10",
+        "expected_arrival_ts": "2026-12-28T21:40:18+09:00",
+        "early_arrival_ts": "2026-12-28T21:39:34+09:00",
+        "late_arrival_ts": "2026-12-28T21:41:08+09:00",
+        "sample_days": 19,
+        "runs": 20
+      },
+      {
+        "id": "2026-12-28:11",
+        "expected_arrival_ts": "2026-12-28T22:10:16+09:00",
+        "early_arrival_ts": "2026-12-28T22:09:45+09:00",
+        "late_arrival_ts": "2026-12-28T22:12:09+09:00",
+        "sample_days": 11,
+        "runs": 13
+      },
+      {
+        "id": "2026-12-28:12",
+        "expected_arrival_ts": "2026-12-28T22:40:10+09:00",
+        "early_arrival_ts": "2026-12-28T22:38:24+09:00",
+        "late_arrival_ts": "2026-12-28T22:43:24+09:00",
+        "sample_days": 11,
+        "runs": 11
+      }
+    ]
   },
-  "generated_at": "2026-12-25T00:00:02.214151+09:00",
+  "generated_at": "2026-12-28T15:00:05.557325+09:00",
   "latest": {
-    "ts_kst": "2026-12-24T23:59:01+09:00",
-    "vehId": "",
-    "plateNo": "",
-    "predict_sec": "",
-    "remain_seat": "",
-    "state_cd": "",
-    "flag": "",
-    "location_no": "",
-    "source": "kakao"
-  },
-  "latest_valid": {
-    "ts_kst": "2026-12-24T23:10:02+09:00",
-    "vehId": "204001378",
-    "plateNo": "경기70아7046",
-    "predict_sec": "11",
+    "ts_kst": "2026-12-28T15:00:02+09:00",
+    "vehId": "204003592",
+    "plateNo": "경기70아6518",
+    "predict_sec": "540",
     "remain_seat": "44",
     "state_cd": "",
-    "flag": "",
-    "location_no": "1",
-    "source": "naver"
+    "flag": "PASS",
+    "location_no": "3",
+    "source": "gbis_web"
+  },
+  "latest_valid": {
+    "ts_kst": "2026-12-28T15:00:02+09:00",
+    "vehId": "204003592",
+    "plateNo": "경기70아6518",
+    "predict_sec": "540",
+    "remain_seat": "44",
+    "state_cd": "",
+    "flag": "PASS",
+    "location_no": "3",
+    "source": "gbis_web"
   },
   "today": {
-    "samples": 0,
-    "min_predict_sec": null,
-    "avg_predict_sec": null
+    "samples": 1,
+    "min_predict_sec": 540,
+    "avg_predict_sec": 540
   },
-  "prediction_samples": 23862,
-  "valid_prediction_samples": 12446,
+  "prediction_samples": 23863,
+  "valid_prediction_samples": 12447,
   "no_bus_samples": 11316,
   "invalid_samples": 100,
   "arrival_records": 665,
@@ -495,20 +663,14 @@
       "samples": 354,
       "min_predict_sec": 5,
       "avg_predict_sec": 370
+    },
+    "2026-12-28": {
+      "samples": 1,
+      "min_predict_sec": 540,
+      "avg_predict_sec": 540
     }
   },
   "recent_predictions": [
-    {
-      "ts_kst": "2026-12-24T23:29:35+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "PASS",
-      "location_no": "",
-      "source": "gbis_web"
-    },
     {
       "ts_kst": "2026-12-24T23:30:35+09:00",
       "vehId": "",
@@ -827,6 +989,17 @@
       "flag": "",
       "location_no": "",
       "source": "kakao"
+    },
+    {
+      "ts_kst": "2026-12-28T15:00:02+09:00",
+      "vehId": "204003592",
+      "plateNo": "경기70아6518",
+      "predict_sec": "540",
+      "remain_seat": "44",
+      "state_cd": "",
+      "flag": "PASS",
+      "location_no": "3",
+      "source": "gbis_web"
     }
   ],
   "recent_arrivals": [
