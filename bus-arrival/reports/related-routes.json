@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 217317,
+  "signals_count": 217332,
   "target_estimated_arrivals_count": 649,
   "candidate_routes": [
     {
@@ -122,20 +122,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000044,
-      "route_name": "350",
-      "sta_order": 62,
-      "observed_days": 41,
-      "vehicle_signals": 864,
-      "followed_by_3100_within_20m": 516,
-      "follow_rate": 0.597,
-      "target_coverage": 0.461,
-      "median_lead_minutes": 8.77,
-      "min_lead_minutes": 0.02,
-      "max_lead_minutes": 20.0,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 241215006,
       "route_name": "73-1",
       "sta_order": 4,
@@ -150,17 +136,17 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000163,
-      "route_name": "310",
-      "sta_order": 40,
+      "route_id": 204000044,
+      "route_name": "350",
+      "sta_order": 62,
       "observed_days": 41,
-      "vehicle_signals": 450,
-      "followed_by_3100_within_20m": 268,
+      "vehicle_signals": 864,
+      "followed_by_3100_within_20m": 515,
       "follow_rate": 0.596,
-      "target_coverage": 0.466,
-      "median_lead_minutes": 9.06,
-      "min_lead_minutes": 0.0,
-      "max_lead_minutes": 19.97,
+      "target_coverage": 0.461,
+      "median_lead_minutes": 8.75,
+      "min_lead_minutes": 0.02,
+      "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
     },
     {
@@ -175,6 +161,20 @@
       "median_lead_minutes": 8.88,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.98,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000163,
+      "route_name": "310",
+      "sta_order": 40,
+      "observed_days": 41,
+      "vehicle_signals": 450,
+      "followed_by_3100_within_20m": 267,
+      "follow_rate": 0.593,
+      "target_coverage": 0.463,
+      "median_lead_minutes": 9.05,
+      "min_lead_minutes": 0.0,
+      "max_lead_minutes": 19.97,
       "sufficient_for_screening": true
     },
     {
@@ -276,20 +276,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 204000192,
-      "route_name": "311",
-      "sta_order": 84,
-      "observed_days": 41,
-      "vehicle_signals": 377,
-      "followed_by_3100_within_20m": 193,
-      "follow_rate": 0.512,
-      "target_coverage": 0.42,
-      "median_lead_minutes": 9.57,
-      "min_lead_minutes": 0.0,
-      "max_lead_minutes": 19.92,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000070,
       "route_name": "9007",
       "sta_order": 16,
@@ -315,6 +301,20 @@
       "median_lead_minutes": 9.07,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.83,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 204000192,
+      "route_name": "311",
+      "sta_order": 84,
+      "observed_days": 41,
+      "vehicle_signals": 377,
+      "followed_by_3100_within_20m": 192,
+      "follow_rate": 0.509,
+      "target_coverage": 0.418,
+      "median_lead_minutes": 9.48,
+      "min_lead_minutes": 0.0,
+      "max_lead_minutes": 19.92,
       "sufficient_for_screening": true
     },
     {
@@ -432,5 +432,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-28T23:32:16.169503+09:00"
+  "generated_at": "2026-12-28T23:34:25.723889+09:00"
 }
