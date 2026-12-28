@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 5445,
+  "observed_station_list_polls": 5446,
   "prediction_poll_days": 68,
-  "discarded_signal_rows": 136475,
+  "discarded_signal_rows": 136502,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -512,21 +512,21 @@
       "sta_order": 55,
       "observed_days": 41,
       "vehicle_events": 268,
-      "labelled_events": 253,
+      "labelled_events": 254,
       "matched": 113,
-      "nonmatched": 140,
-      "censored": 15,
-      "proxy_hit_rate": 0.447,
+      "nonmatched": 141,
+      "censored": 14,
+      "proxy_hit_rate": 0.445,
       "target_absent_at_first_signal": 161,
       "simultaneous_eta_pairs": 107,
       "candidate_eta_before_target_eta": 44,
       "median_simultaneous_lead_min": -0.87,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 107,
-        "candidate_hit_rate": 0.467,
+        "test_events": 108,
+        "candidate_hit_rate": 0.463,
         "time_only_hit_rate": 0.629,
-        "difference_pp": -16.2,
+        "difference_pp": -16.6,
         "train_days": 24,
         "test_days": 17
       },
@@ -641,16 +641,16 @@
       "route_name": "6011",
       "sta_order": 23,
       "observed_days": 16,
-      "vehicle_events": 222,
+      "vehicle_events": 223,
       "labelled_events": 206,
       "matched": 113,
       "nonmatched": 93,
-      "censored": 16,
+      "censored": 17,
       "proxy_hit_rate": 0.549,
       "target_absent_at_first_signal": 110,
-      "simultaneous_eta_pairs": 112,
+      "simultaneous_eta_pairs": 113,
       "candidate_eta_before_target_eta": 79,
-      "median_simultaneous_lead_min": 2.51,
+      "median_simultaneous_lead_min": 2.48,
       "forward_date_test": {
         "status": "screening_only",
         "test_events": 70,
@@ -792,5 +792,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-28T18:22:08.575695+09:00"
+  "generated_at": "2026-12-28T18:23:07.179887+09:00"
 }
