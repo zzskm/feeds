@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 5406,
+  "observed_station_list_polls": 5407,
   "prediction_poll_days": 68,
-  "discarded_signal_rows": 135420,
+  "discarded_signal_rows": 135444,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -18,10 +18,10 @@
       "sta_order": 8,
       "observed_days": 41,
       "vehicle_events": 861,
-      "labelled_events": 817,
+      "labelled_events": 818,
       "matched": 461,
-      "nonmatched": 356,
-      "censored": 44,
+      "nonmatched": 357,
+      "censored": 43,
       "proxy_hit_rate": 0.564,
       "target_absent_at_first_signal": 484,
       "simultaneous_eta_pairs": 377,
@@ -29,9 +29,9 @@
       "median_simultaneous_lead_min": 0.55,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 342,
-        "candidate_hit_rate": 0.541,
-        "time_only_hit_rate": 0.681,
+        "test_events": 343,
+        "candidate_hit_rate": 0.539,
+        "time_only_hit_rate": 0.68,
         "difference_pp": -14.1,
         "train_days": 24,
         "test_days": 17
@@ -147,16 +147,16 @@
       "route_name": "9007",
       "sta_order": 16,
       "observed_days": 41,
-      "vehicle_events": 616,
+      "vehicle_events": 617,
       "labelled_events": 575,
       "matched": 293,
       "nonmatched": 282,
-      "censored": 41,
+      "censored": 42,
       "proxy_hit_rate": 0.51,
       "target_absent_at_first_signal": 369,
-      "simultaneous_eta_pairs": 247,
-      "candidate_eta_before_target_eta": 167,
-      "median_simultaneous_lead_min": 2.88,
+      "simultaneous_eta_pairs": 248,
+      "candidate_eta_before_target_eta": 168,
+      "median_simultaneous_lead_min": 2.92,
       "forward_date_test": {
         "status": "screening_only",
         "test_events": 243,
@@ -792,5 +792,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-28T16:37:01.795630+09:00"
+  "generated_at": "2026-12-28T16:38:02.136657+09:00"
 }
