@@ -65,7 +65,7 @@
   "runtime_schema_version": 2,
   "model_status": "ready",
   "model_trained_through": "2026-12-28",
-  "publish_prepared_at": "2026-12-29T14:59:31.500563+00:00",
-  "poll_to_publish_prepare_sec": 5.501,
+  "publish_prepared_at": "2026-12-29T15:00:30.189251+00:00",
+  "poll_to_publish_prepare_sec": 64.189,
   "publication_stage": "prepared_not_deployed"
 }
