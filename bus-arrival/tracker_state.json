@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-28",
-  "daily_calls": 277,
-  "cur_vid": null,
-  "cur_plate": "",
-  "first_seen": null,
-  "last_seen": null,
-  "min_predict": 99999,
-  "max_predict": -1,
-  "samples": 0,
-  "last_predict": null,
+  "date": "2026-12-29",
+  "daily_calls": 0,
+  "cur_vid": 204001379,
+  "cur_plate": "경기70아7047",
+  "first_seen": "2026-12-29T15:00:03+09:00",
+  "last_seen": "2026-12-29T15:00:03+09:00",
+  "min_predict": 440,
+  "max_predict": 440,
+  "samples": 1,
+  "last_predict": 440,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "PASS",
+  "last_flag": "",
   "miss_count": 0,
-  "last_poll": "2026-12-28T23:59:09+09:00",
-  "last_success": "2026-12-28T23:59:09+09:00",
-  "last_location": null,
+  "last_poll": "2026-12-29T15:00:03+09:00",
+  "last_success": "2026-12-29T15:00:03+09:00",
+  "last_location": 2,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-29T00:00:09+09:00",
+  "next_poll_ts": "2026-12-29T15:00:33+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
-    "session_id": "d65377b586db4df08dc3831790ff1c81",
+    "session_id": "6f5d0ece160e4b57acd2a72c9b127445",
     "consecutive_timeouts": 0
   },
   "sources": {
     "official": {
-      "date": "2026-12-28",
-      "calls": 181,
-      "ok": 181,
+      "date": "2026-12-29",
+      "calls": 0,
+      "ok": 0,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
@@ -36,19 +36,19 @@
       "last_error": null
     },
     "naver": {
-      "date": "2026-12-28",
-      "calls": 176,
-      "ok": 176,
+      "date": "2026-12-29",
+      "calls": 1,
+      "ok": 1,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-28T23:58:09+09:00",
+      "last_success": "2026-12-29T15:00:03+09:00",
       "last_error": null
     },
     "gbis_web": {
-      "date": "2026-12-28",
-      "calls": 177,
-      "ok": 177,
+      "date": "2026-12-29",
+      "calls": 0,
+      "ok": 0,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
@@ -56,9 +56,9 @@
       "last_error": null
     },
     "kakao": {
-      "date": "2026-12-28",
-      "calls": 180,
-      "ok": 180,
+      "date": "2026-12-29",
+      "calls": 0,
+      "ok": 0,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
@@ -80,35 +80,39 @@
     "204003591": "2026-12-28T23:10:27+09:00"
   },
   "rotation": {
-    "bag": []
+    "bag": [
+      "kakao",
+      "gbis_web",
+      "official"
+    ]
   },
   "gbis_web": {
-    "date": "2026-12-28",
-    "calls": 533,
-    "last_call": "2026-12-28T23:59:09+09:00",
+    "date": "2026-12-29",
+    "calls": 1,
+    "last_call": "2026-12-29T15:00:03+09:00",
     "consec_fail": 0,
     "skip_until": null,
-    "last_success": "2026-12-28T23:59:10+09:00",
+    "last_success": "2026-12-29T15:00:05+09:00",
     "positions": {
-      "204003591": {
-        "order": 22,
-        "bus_position": "1",
-        "ts": "2026-12-28T23:59:10+09:00"
-      },
       "204001379": {
-        "order": 32,
+        "order": 4,
         "bus_position": "2",
-        "ts": "2026-12-28T23:59:10+09:00"
+        "ts": "2026-12-29T15:00:05+09:00"
       },
       "204003592": {
-        "order": 36,
+        "order": 15,
         "bus_position": "2",
-        "ts": "2026-12-28T23:59:10+09:00"
+        "ts": "2026-12-29T15:00:05+09:00"
       },
       "204003593": {
-        "order": 39,
+        "order": 24,
+        "bus_position": "1",
+        "ts": "2026-12-29T15:00:05+09:00"
+      },
+      "204001378": {
+        "order": 34,
         "bus_position": "2",
-        "ts": "2026-12-28T23:39:35+09:00"
+        "ts": "2026-12-29T15:00:05+09:00"
       }
     }
   }
