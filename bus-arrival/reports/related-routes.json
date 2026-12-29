@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 221176,
+  "signals_count": 221218,
   "target_estimated_arrivals_count": 656,
   "candidate_routes": [
     {
@@ -108,20 +108,6 @@
       "sufficient_for_screening": true
     },
     {
-      "route_id": 241215006,
-      "route_name": "73-1",
-      "sta_order": 4,
-      "observed_days": 40,
-      "vehicle_signals": 153,
-      "followed_by_3100_within_20m": 92,
-      "follow_rate": 0.601,
-      "target_coverage": 0.203,
-      "median_lead_minutes": 9.18,
-      "min_lead_minutes": 0.22,
-      "max_lead_minutes": 19.92,
-      "sufficient_for_screening": true
-    },
-    {
       "route_id": 204000056,
       "route_name": "4500",
       "sta_order": 83,
@@ -147,6 +133,20 @@
       "median_lead_minutes": 8.75,
       "min_lead_minutes": 0.02,
       "max_lead_minutes": 20.0,
+      "sufficient_for_screening": true
+    },
+    {
+      "route_id": 241215006,
+      "route_name": "73-1",
+      "sta_order": 4,
+      "observed_days": 40,
+      "vehicle_signals": 153,
+      "followed_by_3100_within_20m": 91,
+      "follow_rate": 0.595,
+      "target_coverage": 0.201,
+      "median_lead_minutes": 9.2,
+      "min_lead_minutes": 0.22,
+      "max_lead_minutes": 19.92,
       "sufficient_for_screening": true
     },
     {
@@ -197,10 +197,10 @@
       "sta_order": 30,
       "observed_days": 42,
       "vehicle_signals": 737,
-      "followed_by_3100_within_20m": 415,
-      "follow_rate": 0.563,
-      "target_coverage": 0.71,
-      "median_lead_minutes": 9.17,
+      "followed_by_3100_within_20m": 414,
+      "follow_rate": 0.562,
+      "target_coverage": 0.708,
+      "median_lead_minutes": 9.16,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 19.93,
       "sufficient_for_screening": true
@@ -224,7 +224,7 @@
       "route_name": "55",
       "sta_order": 8,
       "observed_days": 42,
-      "vehicle_signals": 897,
+      "vehicle_signals": 898,
       "followed_by_3100_within_20m": 499,
       "follow_rate": 0.556,
       "target_coverage": 0.737,
@@ -323,10 +323,10 @@
       "sta_order": 49,
       "observed_days": 42,
       "vehicle_signals": 383,
-      "followed_by_3100_within_20m": 190,
-      "follow_rate": 0.496,
-      "target_coverage": 0.411,
-      "median_lead_minutes": 7.78,
+      "followed_by_3100_within_20m": 189,
+      "follow_rate": 0.493,
+      "target_coverage": 0.409,
+      "median_lead_minutes": 7.93,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -351,10 +351,10 @@
       "sta_order": 30,
       "observed_days": 42,
       "vehicle_signals": 317,
-      "followed_by_3100_within_20m": 153,
-      "follow_rate": 0.483,
-      "target_coverage": 0.198,
-      "median_lead_minutes": 10.0,
+      "followed_by_3100_within_20m": 152,
+      "follow_rate": 0.479,
+      "target_coverage": 0.196,
+      "median_lead_minutes": 9.94,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -365,10 +365,10 @@
       "sta_order": 11,
       "observed_days": 41,
       "vehicle_signals": 385,
-      "followed_by_3100_within_20m": 178,
-      "follow_rate": 0.462,
+      "followed_by_3100_within_20m": 177,
+      "follow_rate": 0.46,
       "target_coverage": 0.203,
-      "median_lead_minutes": 7.02,
+      "median_lead_minutes": 6.98,
       "min_lead_minutes": 0.22,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -393,10 +393,10 @@
       "sta_order": 12,
       "observed_days": 41,
       "vehicle_signals": 235,
-      "followed_by_3100_within_20m": 102,
-      "follow_rate": 0.434,
+      "followed_by_3100_within_20m": 101,
+      "follow_rate": 0.43,
       "target_coverage": 0.135,
-      "median_lead_minutes": 10.52,
+      "median_lead_minutes": 10.53,
       "min_lead_minutes": 0.33,
       "max_lead_minutes": 19.97,
       "sufficient_for_screening": true
@@ -432,5 +432,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-29T19:18:24.176247+09:00"
+  "generated_at": "2026-12-29T19:20:34.870669+09:00"
 }
