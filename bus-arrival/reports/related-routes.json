@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 218925,
+  "signals_count": 218967,
   "target_estimated_arrivals_count": 651,
   "candidate_routes": [
     {
@@ -168,9 +168,9 @@
       "route_name": "310",
       "sta_order": 40,
       "observed_days": 42,
-      "vehicle_signals": 457,
+      "vehicle_signals": 458,
       "followed_by_3100_within_20m": 269,
-      "follow_rate": 0.589,
+      "follow_rate": 0.587,
       "target_coverage": 0.466,
       "median_lead_minutes": 9.05,
       "min_lead_minutes": 0.0,
@@ -210,9 +210,9 @@
       "route_name": "6003",
       "sta_order": 30,
       "observed_days": 42,
-      "vehicle_signals": 723,
+      "vehicle_signals": 724,
       "followed_by_3100_within_20m": 405,
-      "follow_rate": 0.56,
+      "follow_rate": 0.559,
       "target_coverage": 0.709,
       "median_lead_minutes": 9.17,
       "min_lead_minutes": 0.03,
@@ -365,10 +365,10 @@
       "sta_order": 11,
       "observed_days": 41,
       "vehicle_signals": 385,
-      "followed_by_3100_within_20m": 175,
-      "follow_rate": 0.455,
+      "followed_by_3100_within_20m": 174,
+      "follow_rate": 0.452,
       "target_coverage": 0.203,
-      "median_lead_minutes": 7.05,
+      "median_lead_minutes": 7.02,
       "min_lead_minutes": 0.22,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -393,10 +393,10 @@
       "sta_order": 12,
       "observed_days": 41,
       "vehicle_signals": 235,
-      "followed_by_3100_within_20m": 98,
-      "follow_rate": 0.417,
+      "followed_by_3100_within_20m": 97,
+      "follow_rate": 0.413,
       "target_coverage": 0.134,
-      "median_lead_minutes": 10.55,
+      "median_lead_minutes": 10.52,
       "min_lead_minutes": 0.33,
       "max_lead_minutes": 19.97,
       "sufficient_for_screening": true
@@ -432,5 +432,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-29T16:42:51.477023+09:00"
+  "generated_at": "2026-12-29T16:43:49.794824+09:00"
 }
