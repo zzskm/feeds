@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 223856,
+  "signals_count": 223870,
   "target_estimated_arrivals_count": 664,
   "candidate_routes": [
     {
@@ -225,10 +225,10 @@
       "sta_order": 82,
       "observed_days": 42,
       "vehicle_signals": 500,
-      "followed_by_3100_within_20m": 282,
-      "follow_rate": 0.564,
+      "followed_by_3100_within_20m": 281,
+      "follow_rate": 0.562,
       "target_coverage": 0.503,
-      "median_lead_minutes": 9.69,
+      "median_lead_minutes": 9.6,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -309,10 +309,10 @@
       "sta_order": 84,
       "observed_days": 42,
       "vehicle_signals": 387,
-      "followed_by_3100_within_20m": 196,
-      "follow_rate": 0.506,
-      "target_coverage": 0.413,
-      "median_lead_minutes": 9.38,
+      "followed_by_3100_within_20m": 195,
+      "follow_rate": 0.504,
+      "target_coverage": 0.411,
+      "median_lead_minutes": 9.4,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 19.92,
       "sufficient_for_screening": true
@@ -419,8 +419,8 @@
       "route_id": 204000179,
       "route_name": "반디4",
       "sta_order": 22,
-      "observed_days": 5,
-      "vehicle_signals": 5,
+      "observed_days": 6,
+      "vehicle_signals": 6,
       "followed_by_3100_within_20m": 0,
       "follow_rate": 0.0,
       "target_coverage": 0.0,
@@ -432,5 +432,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-29T23:40:07.624704+09:00"
+  "generated_at": "2026-12-29T23:42:15.556329+09:00"
 }
