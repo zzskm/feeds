@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 222385,
+  "signals_count": 222420,
   "target_estimated_arrivals_count": 659,
   "candidate_routes": [
     {
@@ -183,10 +183,10 @@
       "sta_order": 10,
       "observed_days": 42,
       "vehicle_signals": 355,
-      "followed_by_3100_within_20m": 202,
-      "follow_rate": 0.569,
-      "target_coverage": 0.246,
-      "median_lead_minutes": 8.93,
+      "followed_by_3100_within_20m": 201,
+      "follow_rate": 0.566,
+      "target_coverage": 0.243,
+      "median_lead_minutes": 8.95,
       "min_lead_minutes": 0.03,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -239,10 +239,10 @@
       "sta_order": 8,
       "observed_days": 42,
       "vehicle_signals": 901,
-      "followed_by_3100_within_20m": 502,
-      "follow_rate": 0.557,
-      "target_coverage": 0.737,
-      "median_lead_minutes": 9.75,
+      "followed_by_3100_within_20m": 501,
+      "follow_rate": 0.556,
+      "target_coverage": 0.734,
+      "median_lead_minutes": 9.73,
       "min_lead_minutes": 0.0,
       "max_lead_minutes": 20.0,
       "sufficient_for_screening": true
@@ -432,5 +432,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-29T21:04:27.010863+09:00"
+  "generated_at": "2026-12-29T21:05:27.365884+09:00"
 }
