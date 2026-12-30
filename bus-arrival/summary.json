@@ -97,7 +97,7 @@
     "quick_reappearance": 9,
     "overlapping_trip": 0,
     "alternate_source_rows": 6642,
-    "prediction_rows": 16799,
+    "prediction_rows": 16801,
     "arrival_rows": 390,
     "short_track_trips": 18,
     "reasons": {
@@ -108,7 +108,7 @@
     "matched_trips": 341,
     "eligible_trips": 326,
     "api_signal_trips": 2,
-    "no_bus_rows": 8005,
+    "no_bus_rows": 8007,
     "unmatched_vehicle_rows": 6642,
     "window_days": 42
   },
@@ -305,17 +305,17 @@
       }
     ]
   },
-  "generated_at": "2026-12-30T22:12:36.705775+09:00",
+  "generated_at": "2026-12-30T22:14:44.523842+09:00",
   "latest": {
-    "ts_kst": "2026-12-30T22:12:26+09:00",
+    "ts_kst": "2026-12-30T22:14:26+09:00",
     "vehId": "",
     "plateNo": "",
     "predict_sec": "",
     "remain_seat": "",
     "state_cd": "",
-    "flag": "",
+    "flag": "PASS",
     "location_no": "",
-    "source": "kakao"
+    "source": "official"
   },
   "latest_valid": {
     "ts_kst": "2026-12-30T22:09:26+09:00",
@@ -333,9 +333,9 @@
     "min_predict_sec": 4,
     "avg_predict_sec": 376
   },
-  "prediction_samples": 25826,
+  "prediction_samples": 25828,
   "valid_prediction_samples": 13390,
-  "no_bus_samples": 12325,
+  "no_bus_samples": 12327,
   "invalid_samples": 111,
   "arrival_records": 708,
   "departure_reasons": {
@@ -689,28 +689,6 @@
   },
   "recent_predictions": [
     {
-      "ts_kst": "2026-12-30T21:52:06+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "",
-      "location_no": "",
-      "source": "kakao"
-    },
-    {
-      "ts_kst": "2026-12-30T21:53:06+09:00",
-      "vehId": "",
-      "plateNo": "",
-      "predict_sec": "",
-      "remain_seat": "",
-      "state_cd": "",
-      "flag": "PASS",
-      "location_no": "",
-      "source": "official"
-    },
-    {
       "ts_kst": "2026-12-30T21:54:09+09:00",
       "vehId": "",
       "plateNo": "",
@@ -1017,6 +995,28 @@
       "flag": "",
       "location_no": "",
       "source": "kakao"
+    },
+    {
+      "ts_kst": "2026-12-30T22:13:26+09:00",
+      "vehId": "",
+      "plateNo": "",
+      "predict_sec": "",
+      "remain_seat": "",
+      "state_cd": "",
+      "flag": "PASS",
+      "location_no": "",
+      "source": "gbis_web"
+    },
+    {
+      "ts_kst": "2026-12-30T22:14:26+09:00",
+      "vehId": "",
+      "plateNo": "",
+      "predict_sec": "",
+      "remain_seat": "",
+      "state_cd": "",
+      "flag": "PASS",
+      "location_no": "",
+      "source": "official"
     }
   ],
   "recent_arrivals": [
