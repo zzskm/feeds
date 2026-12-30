@@ -8,9 +8,9 @@
   "arrival_truth": "target_api_derived_proxy_not_measured_arrival",
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
-  "observed_station_list_polls": 5768,
+  "observed_station_list_polls": 5769,
   "prediction_poll_days": 70,
-  "discarded_signal_rows": 143738,
+  "discarded_signal_rows": 143759,
   "candidate_routes": [
     {
       "route_id": 204000017,
@@ -70,10 +70,10 @@
       "sta_order": 51,
       "observed_days": 43,
       "vehicle_events": 791,
-      "labelled_events": 724,
+      "labelled_events": 725,
       "matched": 371,
-      "nonmatched": 353,
-      "censored": 67,
+      "nonmatched": 354,
+      "censored": 66,
       "proxy_hit_rate": 0.512,
       "target_absent_at_first_signal": 456,
       "simultaneous_eta_pairs": 335,
@@ -81,10 +81,10 @@
       "median_simultaneous_lead_min": 2.03,
       "forward_date_test": {
         "status": "screening_only",
-        "test_events": 292,
-        "candidate_hit_rate": 0.517,
-        "time_only_hit_rate": 0.615,
-        "difference_pp": -9.8,
+        "test_events": 293,
+        "candidate_hit_rate": 0.515,
+        "time_only_hit_rate": 0.617,
+        "difference_pp": -10.1,
         "train_days": 25,
         "test_days": 18
       },
@@ -199,16 +199,16 @@
       "route_name": "310",
       "sta_order": 40,
       "observed_days": 43,
-      "vehicle_events": 467,
+      "vehicle_events": 468,
       "labelled_events": 440,
       "matched": 240,
       "nonmatched": 200,
-      "censored": 27,
+      "censored": 28,
       "proxy_hit_rate": 0.545,
       "target_absent_at_first_signal": 247,
-      "simultaneous_eta_pairs": 220,
+      "simultaneous_eta_pairs": 221,
       "candidate_eta_before_target_eta": 127,
-      "median_simultaneous_lead_min": 1.48,
+      "median_simultaneous_lead_min": 1.47,
       "forward_date_test": {
         "status": "screening_only",
         "test_events": 177,
@@ -792,5 +792,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-30T22:08:31.627422+09:00"
+  "generated_at": "2026-12-30T22:09:32.416622+09:00"
 }
