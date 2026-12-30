@@ -6,7 +6,7 @@
   "window_minutes": 20,
   "minimum_days": 10,
   "minimum_vehicle_signals": 15,
-  "signals_count": 225779,
+  "signals_count": 225792,
   "target_estimated_arrivals_count": 679,
   "candidate_routes": [
     {
@@ -196,9 +196,9 @@
       "route_name": "6011",
       "sta_order": 23,
       "observed_days": 18,
-      "vehicle_signals": 244,
+      "vehicle_signals": 245,
       "followed_by_3100_within_20m": 138,
-      "follow_rate": 0.566,
+      "follow_rate": 0.563,
       "target_coverage": 0.519,
       "median_lead_minutes": 10.5,
       "min_lead_minutes": 0.15,
@@ -224,9 +224,9 @@
       "route_name": "6003",
       "sta_order": 30,
       "observed_days": 43,
-      "vehicle_signals": 747,
+      "vehicle_signals": 748,
       "followed_by_3100_within_20m": 420,
-      "follow_rate": 0.562,
+      "follow_rate": 0.561,
       "target_coverage": 0.692,
       "median_lead_minutes": 8.99,
       "min_lead_minutes": 0.03,
@@ -419,8 +419,8 @@
       "route_id": 204000179,
       "route_name": "반디4",
       "sta_order": 22,
-      "observed_days": 6,
-      "vehicle_signals": 6,
+      "observed_days": 7,
+      "vehicle_signals": 7,
       "followed_by_3100_within_20m": 0,
       "follow_rate": 0.0,
       "target_coverage": 0.0,
@@ -432,5 +432,5 @@
   ],
   "status": "screening",
   "warning": "상관관계는 예측 개선을 입증하지 않음. 시간대 통제 및 미래 날짜 검증, 기존 알림 안전율 비교가 필요함.",
-  "generated_at": "2026-12-30T23:43:43.245670+09:00"
+  "generated_at": "2026-12-30T23:45:51.410889+09:00"
 }
