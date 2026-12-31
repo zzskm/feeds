@@ -1,50 +1,14 @@
 {
-  "last_poll": "2026-12-31T19:54:31+09:00",
-  "last_poll_local": "2026-12-31 19:54:34+09:00",
-  "route_id": 204000170,
+  "last_poll": "2026-12-31T19:55:17+09:00",
+  "last_poll_local": "2026-12-31 19:55:18+09:00",
+  "error": "no_bus",
   "secondary_station_id": 205000029,
   "secondary_mobile_no": "06004",
-  "current_veh_id": 204001378,
-  "current_plate": "경기70아7046",
-  "first_seen_ts": "2026-12-31T19:41:42+09:00",
-  "safety": {
-    "api_arrival_ts": "2026-12-31T19:55:31+09:00",
-    "corrected_arrival_ts": "2026-12-31T19:55:15+09:00",
-    "safe_arrival_ts": "2026-12-31T19:44:15+09:00",
-    "offset_sec": -676,
-    "method": "trip_lower_quantile",
-    "sample_trips": 293,
-    "alpha": 0.05,
-    "stalled_last_stop": false,
-    "confidence": "conditional_estimate",
-    "observation_ts": "2026-12-31T19:54:31+09:00",
-    "model_status": "ready",
-    "fallback_sec": 660
-  },
-  "predict_sec": 60,
-  "location_no": 1,
-  "next_veh_id": null,
-  "next_plate_no": "",
-  "next_predict_sec": null,
-  "remain_seat": 44,
-  "flag": "PASS",
-  "tracking_samples": 22,
-  "min_predict_in_track": 60,
-  "daily_calls": 252,
-  "confidence": "medium",
-  "last_success": "2026-12-31T19:54:31+09:00",
-  "state_reset": false,
-  "primary_source": "gbis_web",
-  "data_source": "gbis_web",
+  "daily_calls": 254,
+  "last_success": "2026-12-31T19:55:17+09:00",
+  "primary_source": "naver",
+  "data_source": "naver",
   "source_attempts": [
-    {
-      "source": "kakao",
-      "ok": false,
-      "error": {
-        "kind": "timeout",
-        "phase": "connect"
-      }
-    },
     {
       "source": "official",
       "ok": false,
@@ -56,14 +20,18 @@
     {
       "source": "gbis_web",
       "ok": true
+    },
+    {
+      "source": "naver",
+      "ok": true
     }
   ],
   "sources": {
     "official": {
-      "calls": 126,
+      "calls": 127,
       "ok": 0,
-      "fail": 126,
-      "consec_fail": 126,
+      "fail": 127,
+      "consec_fail": 127,
       "last_success": "2026-12-30T23:58:17+09:00",
       "last_error": {
         "kind": "timeout",
@@ -71,11 +39,11 @@
       }
     },
     "gbis_web": {
-      "calls": 182,
-      "ok": 182,
+      "calls": 183,
+      "ok": 183,
       "fail": 0,
       "consec_fail": 0,
-      "last_success": "2026-12-31T19:53:51+09:00"
+      "last_success": "2026-12-31T19:54:46+09:00"
     },
     "kakao": {
       "calls": 31,
@@ -90,11 +58,11 @@
       }
     },
     "naver": {
-      "calls": 184,
-      "ok": 184,
+      "calls": 185,
+      "ok": 185,
       "fail": 0,
       "consec_fail": 0,
-      "last_success": "2026-12-31T19:52:51+09:00"
+      "last_success": "2026-12-31T19:54:46+09:00"
     }
   },
   "official_error_detail": {
@@ -103,11 +71,9 @@
   },
   "gbis_web": {
     "ok": true,
-    "vehicles": 4,
-    "waiting_vehicles": 1,
-    "passes": 0,
+    "skipped": "min_gap",
     "calls": 210,
-    "request_duration_sec": 0.501,
+    "consec_fail": 0,
     "last_success": "2026-12-31T19:54:34+09:00"
   },
   "station_list_error_detail": {
@@ -116,17 +82,17 @@
   },
   "consecutive_connect_timeouts": 0,
   "collect_window": "15:00-24:00",
-  "poll_interval_sec": 30,
-  "api_request_started_at": "2026-12-31T19:53:51+09:00",
-  "api_response_received_at": "2026-12-31T19:54:32+09:00",
-  "api_request_duration_sec": 41.96,
-  "publish_interval_sec": 60,
-  "urgent_publication": true,
-  "publication_reason": "near_stop",
+  "poll_interval_sec": 60,
+  "api_request_started_at": "2026-12-31T19:54:46+09:00",
+  "api_response_received_at": "2026-12-31T19:55:18+09:00",
+  "api_request_duration_sec": 32.41,
+  "publish_interval_sec": 120,
+  "urgent_publication": false,
+  "publication_reason": "normal",
   "runtime_schema_version": 2,
   "model_status": "ready",
   "model_trained_through": "2026-12-30",
-  "publish_prepared_at": "2026-12-31T10:54:40.139704+00:00",
-  "poll_to_publish_prepare_sec": 9.14,
+  "publish_prepared_at": "2026-12-31T10:55:24.458675+00:00",
+  "poll_to_publish_prepare_sec": 7.459,
   "publication_stage": "prepared_not_deployed"
 }
