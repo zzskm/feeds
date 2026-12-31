@@ -26279,3 +26279,4 @@ ts_kst,vehId,plateNo,predict_sec,remain_seat,state_cd,flag,location_no,source
 2026-12-31T19:38:11+09:00,,,,,,PASS,,gbis_web
 2026-12-31T19:39:11+09:00,,,,,,PASS,,gbis_web
 2026-12-31T19:40:11+09:00,,,,,,,,naver
+2026-12-31T19:41:42+09:00,204001378,경기70아7046,600,44,,PASS,4,gbis_web
