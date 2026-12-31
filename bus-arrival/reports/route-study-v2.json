@@ -9,7 +9,7 @@
   "poll_coverage_max_gap_sec": 180,
   "window_minutes": 20,
   "observed_station_list_polls": 5800,
-  "prediction_poll_days": 70,
+  "prediction_poll_days": 71,
   "discarded_signal_rows": 144235,
   "candidate_routes": [
     {
@@ -792,5 +792,5 @@
     }
   ],
   "warning": "ETA and 3100 disappearance are not real arrival ground truth. Same-day events correlate; date holdout is screening, not safety validation. Never use this study to delay or suppress existing alerts.",
-  "generated_at": "2026-12-31T00:00:20.611034+09:00"
+  "generated_at": "2026-12-31T15:00:51.816208+09:00"
 }
