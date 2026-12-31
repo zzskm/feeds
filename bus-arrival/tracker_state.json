@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "daily_calls": 70,
+  "daily_calls": 72,
   "cur_vid": null,
   "cur_plate": "",
   "first_seen": null,
@@ -11,13 +11,13 @@
   "last_predict": null,
   "last_state_cd": null,
   "consec_fail": 0,
-  "last_flag": "",
+  "last_flag": "PASS",
   "miss_count": 0,
-  "last_poll": "2026-12-31T16:17:13+09:00",
-  "last_success": "2026-12-31T16:17:13+09:00",
+  "last_poll": "2026-12-31T16:19:25+09:00",
+  "last_success": "2026-12-31T16:19:25+09:00",
   "last_location": null,
   "first_miss_ts": null,
-  "next_poll_ts": "2026-12-31T16:18:13+09:00",
+  "next_poll_ts": "2026-12-31T16:20:25+09:00",
   "near_stall_since": null,
   "near_stall_predict": null,
   "connection_health": {
@@ -27,10 +27,10 @@
   "sources": {
     "official": {
       "date": "2026-12-31",
-      "calls": 35,
+      "calls": 36,
       "ok": 0,
-      "fail": 35,
-      "consec_fail": 35,
+      "fail": 36,
+      "consec_fail": 36,
       "skip_until": null,
       "last_success": "2026-12-30T23:58:17+09:00",
       "last_error": {
@@ -40,22 +40,22 @@
     },
     "naver": {
       "date": "2026-12-31",
-      "calls": 49,
-      "ok": 49,
+      "calls": 50,
+      "ok": 50,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-31T16:17:13+09:00",
+      "last_success": "2026-12-31T16:18:25+09:00",
       "last_error": null
     },
     "gbis_web": {
       "date": "2026-12-31",
-      "calls": 49,
-      "ok": 49,
+      "calls": 50,
+      "ok": 50,
       "fail": 0,
       "consec_fail": 0,
       "skip_until": null,
-      "last_success": "2026-12-31T16:14:06+09:00",
+      "last_success": "2026-12-31T16:19:25+09:00",
       "last_error": null
     },
     "kakao": {
@@ -86,30 +86,33 @@
     "204001378": "2026-12-31T15:55:21+09:00"
   },
   "rotation": {
-    "bag": []
+    "bag": [
+      "naver",
+      "kakao"
+    ]
   },
   "gbis_web": {
     "date": "2026-12-31",
-    "calls": 55,
-    "last_call": "2026-12-31T16:16:54+09:00",
+    "calls": 56,
+    "last_call": "2026-12-31T16:18:55+09:00",
     "consec_fail": 0,
     "skip_until": null,
-    "last_success": "2026-12-31T16:16:56+09:00",
+    "last_success": "2026-12-31T16:18:57+09:00",
     "positions": {
       "204001378": {
         "order": 11,
-        "bus_position": "1",
-        "ts": "2026-12-31T16:16:56+09:00"
+        "bus_position": "2",
+        "ts": "2026-12-31T16:18:57+09:00"
       },
       "204001377": {
-        "order": 20,
-        "bus_position": "1",
-        "ts": "2026-12-31T16:16:56+09:00"
+        "order": 21,
+        "bus_position": "2",
+        "ts": "2026-12-31T16:18:57+09:00"
       },
       "204003591": {
         "order": 31,
-        "bus_position": "1",
-        "ts": "2026-12-31T16:16:56+09:00"
+        "bus_position": "2",
+        "ts": "2026-12-31T16:18:57+09:00"
       },
       "204001379": {
         "order": 37,
